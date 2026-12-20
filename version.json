@@ -1,25 +1,14 @@
 {
   "editions": {
     "desktop": {
-      "version": "1.11.0",
-      "download": "",
+      "version": "2.4.0",
+      "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
         {
-          "version": "1.11.0",
+          "version": "2.4.0",
           "notes": [
-            "Cloud saves: play on one device and carry on on another, on the web, iPhone, Android, Windows, Mac and Linux (Settings > Cloud saves).",
-            "Samir, a trader of rare (and not quite legal) goods, joins the game from day 5. Play on 20 December for his birthday surprise.",
-            "New language: Azerbaijani.",
-            "Safer installer: Deepgate now always installs into an empty folder of its own, so it can never overwrite or remove another program's files."
-          ]
-        },
-        {
-          "version": "1.10.0",
-          "notes": [
-            "The game now tells you when a new version is out, with a list of what changed.",
-            "Lanternhold: visit the town before, during or after your shift.",
-            "Your own home: romance a resident, get married and start a family.",
-            "Lolfunking, difficulty settings, quick-time events, key remapping and save slots."
+            "This version of Deepgate is no longer updated. Please download the new Deepgate for Windows (Deepgate-Windows.zip): it has everything this one has, plus a walkable 3D town, Samir, Azerbaijani and cloud saves.",
+            "The new version installs separately. When it is installed, you can uninstall this one in Settings > Apps."
           ]
         }
       ]
