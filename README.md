@@ -4,6 +4,12 @@ A checkpoint at the bottom of the world. Made by **Tikbo**.
 
 Deepgate is a game about keeping the gate between the mines of the Underdeep and the lit town of Lanternhold. Check papers, compare seals, question travellers and decide who gets in.
 
+## Play in your browser (iPhone, iPad, Android, any computer)
+
+**[tikbo.github.io/Deepgate](https://tikbo.github.io/Deepgate/)**
+
+On an iPhone or iPad: open the link in Safari, tap the Share button, then **Add to Home Screen**. Deepgate then opens from your home screen like an app, full screen, and also works offline. Your saves stay on your device.
+
 ## Downloads
 
 The games are on the [Releases page](https://github.com/tikbo/Deepgate/releases/latest). The native edition (built with its own engine):

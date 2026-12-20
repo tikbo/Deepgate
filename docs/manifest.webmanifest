@@ -1,0 +1,23 @@
+{
+ "name": "Deepgate",
+ "short_name": "Deepgate",
+ "description": "A checkpoint at the bottom of the world. Made by Tikbo.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "background_color": "#24180f",
+ "theme_color": "#24180f",
+ "icons": [
+  {
+   "src": "icons/icon192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
