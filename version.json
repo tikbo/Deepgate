@@ -7,6 +7,7 @@
         {
           "version": "1.11.0",
           "notes": [
+            "Cloud saves: play on one device and carry on on another, on the web, iPhone, Android, Windows, Mac and Linux (Settings > Cloud saves).",
             "Samir, a trader of rare (and not quite legal) goods, joins the game from day 5. Play on 20 December for his birthday surprise.",
             "New language: Azerbaijani.",
             "Safer installer: Deepgate now always installs into an empty folder of its own, so it can never overwrite or remove another program's files."
@@ -30,6 +31,7 @@
         {
           "version": "1.11.0",
           "notes": [
+            "Cloud saves: play on one device and carry on on another, on the web, iPhone, Android, Windows, Mac and Linux (Settings > Cloud saves).",
             "Samir, a trader of rare (and not quite legal) goods, joins the game from day 5. Play on 20 December for his birthday surprise.",
             "New language: Azerbaijani."
           ]
@@ -49,6 +51,7 @@
         {
           "version": "2.4.0",
           "notes": [
+            "Cloud saves: play on one device and carry on on another, on the web, iPhone, Android, Windows, Mac and Linux (Settings > Cloud saves).",
             "Samir, a trader of rare (and not quite legal) goods, joins the game from day 5. Play on 20 December for his birthday surprise.",
             "New language: Azerbaijani.",
             "Safer installer: Deepgate now always installs into an empty folder of its own, so it can never overwrite or remove another program's files. (Windows)"
