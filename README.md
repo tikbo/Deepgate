@@ -6,11 +6,15 @@ Deepgate is a game about keeping the gate between the mines of the Underdeep and
 
 ## Downloads
 
-The native edition (built with its own engine) is on the [Releases page](https://github.com/tikbo/Deepgate/releases/latest):
+The games are on the [Releases page](https://github.com/tikbo/Deepgate/releases/latest). The native edition (built with its own engine):
 
 - **Windows**: `Deepgate-Native-Setup.exe`
 - **Mac** (Apple silicon and Intel): `Deepgate-Native-Mac.zip`
 - **Linux**: `Deepgate-Native-Linux.zip`
+
+And the phone version:
+
+- **Android** (7.0 and newer): `Deepgate.apk`
 
 `README.txt` explains how to install each one.
 
