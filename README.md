@@ -12,7 +12,7 @@ On an iPhone or iPad: open the link in Safari, tap the Share button, then **Add 
 
 ## Downloads
 
-The games are on the [Releases page](https://github.com/tikbo/Deepgate/releases/latest). The native edition (built with its own engine):
+The games are on the [Releases page](https://github.com/tikbo/Deepgate/releases/latest). For your computer:
 
 - **Windows**: `Deepgate-Windows.zip` (unzip it and run `Deepgate-Setup.exe`)
 - **Mac** (Apple silicon and Intel): `Deepgate-Mac.zip`
