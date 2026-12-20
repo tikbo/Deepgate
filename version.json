@@ -7,8 +7,8 @@
         {
           "version": "2.4.0",
           "notes": [
-            "This version of Deepgate is no longer updated. Please download the new Deepgate for Windows (Deepgate-Windows.zip): it has everything this one has, plus a walkable 3D town, Samir, Azerbaijani and cloud saves.",
-            "The new version installs separately. When it is installed, you can uninstall this one in Settings > Apps."
+            "This version of Deepgate is no longer updated. Please download the new Deepgate for your computer (Deepgate-Windows.zip, Deepgate-Mac.zip or Deepgate-Linux.zip): it has everything this one has, plus a walkable 3D town, Samir, Azerbaijani and cloud saves.",
+            "The new version installs separately. Once it is installed, you can remove this one."
           ]
         }
       ]
@@ -58,6 +58,34 @@
             "Lanternhold as a walkable 3D town, with shops, a bar and the residents you let in.",
             "Home and family: romance, marriage and children.",
             "Tutorial, key remapping and save slots."
+          ]
+        }
+      ]
+    },
+    "desktop-mac": {
+      "version": "1.11.0",
+      "download": "",
+      "changes": [
+        {
+          "version": "1.11.0",
+          "notes": [
+            "Cloud saves: play on one device and carry on on another (Settings > Cloud saves).",
+            "Samir, a trader of rare (and not quite legal) goods, joins the game from day 5. Play on 20 December for his birthday surprise.",
+            "New language: Azerbaijani."
+          ]
+        }
+      ]
+    },
+    "desktop-linux": {
+      "version": "1.11.0",
+      "download": "",
+      "changes": [
+        {
+          "version": "1.11.0",
+          "notes": [
+            "Cloud saves: play on one device and carry on on another (Settings > Cloud saves).",
+            "Samir, a trader of rare (and not quite legal) goods, joins the game from day 5. Play on 20 December for his birthday surprise.",
+            "New language: Azerbaijani."
           ]
         }
       ]
