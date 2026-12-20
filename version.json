@@ -1,0 +1,51 @@
+{
+  "editions": {
+    "desktop": {
+      "version": "1.10.0",
+      "download": "https://github.com/tikbo/Deepgate/releases/latest",
+      "changes": [
+        {
+          "version": "1.10.0",
+          "notes": [
+            "The game now tells you when a new version is out, with a list of what changed.",
+            "Lanternhold: visit the town before, during or after your shift.",
+            "Your own home: romance a resident, get married and start a family.",
+            "Lolfunking, difficulty settings, quick-time events, key remapping and save slots."
+          ]
+        }
+      ]
+    },
+    "android": {
+      "version": "1.10.0",
+      "download": "https://github.com/tikbo/Deepgate/releases/latest",
+      "changes": [
+        {
+          "version": "1.10.0",
+          "notes": [
+            "The game now tells you when a new version is out, with a list of what changed."
+          ]
+        }
+      ]
+    },
+    "native": {
+      "version": "2.3.0",
+      "download": "https://github.com/tikbo/Deepgate/releases/latest",
+      "changes": [
+        {
+          "version": "2.3.0",
+          "notes": [
+            "The game now tells you when a new version is out, with a list of what changed."
+          ]
+        },
+        {
+          "version": "2.2.0",
+          "notes": [
+            "Lanternhold as a walkable 3D town, with shops, a bar and the residents you let in.",
+            "Home and family: romance, marriage and children.",
+            "Tutorial, key remapping and save slots."
+          ]
+        }
+      ]
+    }
+  }
+}
