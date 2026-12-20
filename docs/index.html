@@ -625,6 +625,9 @@ function spacelorian(){
 function forgedReg(){const s=genuine('Registry'),k=ri(0,2);if(k===0)s.shape='lantern';else if(k===1)s.col='#a0522d';else s.text=misspell(s.text);return s}
 function fault(t,f,td,second){
  const d=t.docs,P=t.refugee?d.writ:d.pass,add=(k,n)=>{t.pack[k]=(t.pack[k]||0)+n;t.scale+=n*KG[k]};
+ // a second fault can only change papers that are still there (the first may have removed the pass or the ID)
+ if(['expired','sealtype','name','passno'].includes(f)&&!P)return;
+ if(['passno','face'].includes(f)&&!d.id)return;
  switch(f){
   case'nopass':delete d.pass;break;
   case'nowrit':delete d.writ;break;
@@ -1412,12 +1415,13 @@ function buildPerson(ap){
  if(ap.cats){for(let i=0;i<3;i++){const c=['#e08a3a','#3a3a3a','#e8e2d0'][i],x=-.18+i*.18;bx(g,.16,.14,.14,c,x,1.68+(i%2)*.06,-.3);bx(g,.04,.06,.04,c,x-.05,1.78+(i%2)*.06,-.3);bx(g,.04,.06,.04,c,x+.05,1.78+(i%2)*.06,-.3)}bx(g,.6,.6,.2,'#5e3e22',0,1.3,-.28)}
  if(ap.lol){bx(g,.66,.9,.62,'#8a6a4a',0,1.2,0);bx(g,.2,.9,.08,'#a8875f',-.2,1.2,.3);bx(g,.2,.9,.08,'#a8875f',.2,1.2,.3);bx(g,.36,.05,.04,'#f2c94c',0,1.5,.33,1);bx(g,.1,.1,.04,'#f2c94c',0,1.42,.34,1);bx(g,.5,.08,.04,'#111',0,1.92,.3)}
  if(ap.samir){bx(g,.66,.82,.4,'#1f6b6b',0,1.2,0);bx(g,.1,.82,.42,'#e8b93a',-.12,1.2,0,1);bx(g,.68,.1,.42,'#e8b93a',0,.95,0,1);if(!ap.party){bx(g,.36,.24,.36,'#a0222a',0,2.36,0);bx(g,.04,.2,.04,'#111',.14,2.3,.17)}}
+ let tongue=null;if(ap.samir){const ta=new THREE.Group();ta.position.set(0,1.68,.33);g.add(ta);bx(ta,.17,.4,.05,'#ff6f93',0,-.19,0,1);const tb=new THREE.Group();tb.position.set(0,-.38,0);ta.add(tb);bx(tb,.16,.42,.05,'#ff86a6',0,-.2,0,1);bx(tb,.17,.09,.05,'#f0507c',0,-.39,0,1);tongue={a:ta,b:tb}}
  if(ap.party){bx(g,.4,.14,.4,'#ff5fa2',0,2.31,0);bx(g,.28,.14,.28,'#f2c94c',0,2.45,0);bx(g,.16,.14,.16,'#3a8ae0',0,2.59,0);bx(g,.08,.08,.08,'#ffffff',0,2.7,0,1)}
  if(ap.bandit){bx(g,.58,.2,.06,'#c0392b',0,1.73,.25);bx(g,.58,.08,.56,'#c0392b',0,1.8,0);bx(g,.12,.18,.08,'#a02a1f',.1,1.72,-.3)}
  if(ap.shirt==='#5a2a8a'&&ap.hair==='#e8e2d0'){bx(g,.7,1.1,.06,'#3a1a5a',0,1.05,-.22)}
  let drop=null,slimeTop=null;
  if(ap.mimic){bx(g,.34,.5,.02,'#6fd44f',0,1.25,-.19,1);bx(g,.12,.3,.02,'#6fd44f',.1,.95,-.19,1);slimeTop=bx(g,.5,.14,.5,'#6fd44f',0,2.22,0,1);slimeTop.visible=false;const pud=new THREE.Mesh(new THREE.CircleGeometry(.42,14),new THREE.MeshBasicMaterial({color:0x6fd44f,transparent:true,opacity:.75}));pud.rotation.x=-Math.PI/2;pud.position.y=.02;g.add(pud);drop=bx(g,.07,.12,.07,'#6fd44f',.2,.5,.12,1)}
- return{g,hL,hR,sL,sR,drop,hatG,slimeTop};
+ return{g,hL,hR,sL,sR,drop,hatG,slimeTop,tongue};
 }
 let uid=0;
 function addQueue(z=-40){if(spawned>=quota())return;spawned++;const vip=(G.day===3&&spawned===2)||(G.endless&&G.day>3&&!vipToday&&spawned>1&&R()<.1);if(vip){vipToday=true;if(G.endless&&G.day>4&&!banditToday&&R()<.5)banditNext=true}
@@ -1460,6 +1464,7 @@ function pose(t,now){
  if(m.hatG)m.hatG.visible=!t.hatOff;if(m.slimeTop)m.slimeTop.visible=!!t.hatOff;
  const want=t.walk?t.face:(t.turnT>0?Math.PI:(t.guard?t.idleFace||0:0)),c=m.g.rotation.y,d=((want-c+Math.PI*3)%(Math.PI*2))-Math.PI;m.g.rotation.y=c+d*.2;
  m.hL.rotation.x=sw;m.hR.rotation.x=-sw;m.sL.rotation.x=-sw*.8;m.sR.rotation.x=sw*.8;
+ if(m.tongue){const k=now/1000+t.ph,w=t.walk?Math.sin(t.ph*8):0;m.tongue.a.rotation.x=-.35+Math.sin(k*5.5)*.18+w*.35;m.tongue.a.rotation.z=Math.sin(k*3.1)*.25;m.tongue.b.rotation.x=-.5+Math.sin(k*7.3+1)*.45+w*.5;m.tongue.b.rotation.z=Math.sin(k*4.2)*.35}
  if(m.drop){const p=(now/700+t.ph)%1;m.drop.position.y=.9-p*.88;m.drop.visible=p<.95}
 }
 let last=performance.now(),gateWas=false;
@@ -1865,7 +1870,8 @@ const verCmp=(a,b)=>{const x=String(a).split('.').map(Number),y=String(b).split(
 async function checkUpdate(){
  const url=window.DG_UPDATE_URL||UPDATE_URL;if(!BUILD||!url)return;
  try{const r=await fetch(url+(url.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});if(!r.ok)return;
-  const e=(await r.json())?.editions?.[BUILD.edition];if(!e||!e.version||verCmp(e.version,BUILD.version)<=0)return;
+  const eds=(await r.json())?.editions||{},ua=navigator.userAgent,os=/Windows/.test(ua)?'win':/Mac/.test(ua)?'mac':'linux';
+  const e=BUILD.edition==='desktop'?(eds['desktop-'+os]||eds.desktop):eds[BUILD.edition];if(!e||!e.version||verCmp(e.version,BUILD.version)<=0)return;
   try{if(localStorage.getItem('deepgate-skip-update')===e.version)return}catch{}
   UPD=e;if(phase==='menu'&&$('modal').hidden)showUpdate()}catch{}
 }
