@@ -934,7 +934,7 @@ function reasons(){
 function checkEnd(){const busy=()=>cur||runners.some(r=>!r.done);if(phase==='shift'&&stats.seen>=quota()&&!busy())setTimeout(()=>{if(phase==='shift'&&!busy())endShift()},1600)}
 function decide(kind,reason){
  if(!cur||decided||cur.state!=='desk'||NET.guest)return;
- decided=kind;stats.seen++;setInspect(false);S.stamp(kind==='admit');
+ decided=kind;stats.seen++;setInspect(false);deskStamp(kind==='admit');
  let right,why;
  if(cur.vip){right=kind==='admit';why=cur.who==='samir'?'You turned away Samir, a VIP of the Warden. The Warden owes him a favour, and now he owes you a grudge.':cur.who==='lol'?'You turned away Lolfunking, a VIP of the Warden. Somehow the Warden owes him money.':cur.who==='bandit'?'You turned away Bandit®Pepega, an honoured associate of the Warden. Spacelorian has complained.':'You turned away the Warden\'s VIP. The Warden is furious.';if(!right){G.coins-=10;stats.fines+=10}}
  else if(cur.fix){if(cur.resolved){right=kind==='admit';why=CITE.wrong}else{right=false;why=kind==='admit'?(cur.fix==='name'?CITE.unres:CITE[docFault[cur.hidden.k]]):CITE.askfirst}}
@@ -1435,6 +1435,13 @@ function init3D(){
   [[-.18,1.28,.2],[.15,1.39,.17],[-.1,1.51,.13],[.09,1.61,.1],[.21,1.26,-.05]].forEach(([x,y,z],i)=>add(bm[i%5],.05,.05,.05,tx+x,y,tz+z));
  }}
  W3={renderer,scene,cam,torches,bars,BOX,mats:{}};
+ // the papers and the stamp on the counter: the stamp comes down when you decide, the papers go back through the window
+ {const L=c=>new THREE.MeshLambertMaterial({color:c}),add=(p,m,sx,sy,sz,x,y,z)=>{const o=new THREE.Mesh(BOX,m);o.scale.set(sx,sy,sz);o.position.set(x,y,z);p.add(o);return o};
+  const pap=new THREE.Group();pap.position.set(-.6,1.12,3.75);scene.add(pap);add(pap,L(0xefe3c8),.55,.02,.4,0,.01,0);const p2=add(pap,L(0xe2d4b4),.48,.012,.34,.03,.025,-.02);p2.rotation.y=.12;
+  for(let k=0;k<4;k++)add(pap,L(0x6a5a48),.32-(k%2)*.08,.004,.022,-.04,.033,-.11+k*.065);
+  const mark=add(pap,L(0x3fa34d),.15,.004,.11,.13,.036,.09);mark.visible=false;
+  const stp=new THREE.Group();stp.position.set(1.25,1.12,3.75);scene.add(stp);add(stp,L(0x3a2414),.22,.055,.18,0,.028,0);add(stp,L(0xb0231a),.11,.2,.11,0,.15,0);add(stp,L(0x8a1a12),.18,.08,.18,0,.28,0);
+  W3.desk={pap,stp,mark,anim:null,inAt:0}}
  W3.fx=fxParticles(scene,torches);
  applyQuality();
  try{renderer.compile(scene,cam)}catch{}
@@ -1568,7 +1575,16 @@ function pose(t,now){
  if(m.drop){const p=(now/700+t.ph)%1;m.drop.position.y=.9-p*.88;m.drop.visible=p<.95}
 }
 let last=performance.now(),gateWas=false;
+function deskStamp(admit){if(!W3||!W3.desk)return S.stamp(admit);W3.desk.anim={t0:performance.now(),admit};setTimeout(()=>S.stamp(admit),450)}
+function papersIn(){if(!W3||!W3.desk)return;const D=W3.desk;D.anim=null;D.inAt=performance.now();D.pap.visible=true;D.mark.visible=false}
+function deskAnim(now){if(!W3||!W3.desk)return;const D=W3.desk,V=(x,y,z)=>new THREE.Vector3(x,y,z),H=V(1.25,1.12,3.75),U=V(1.25,1.52,3.75),O=V(-.47,1.52,3.84),M=V(-.47,1.15,3.84),PH=V(-.6,1.12,3.75),SL=V(0,1.17,3.05);
+ const path=(t,k)=>{for(let i=0;i<k.length-1;i++){const[a,pa]=k[i],[b,pb]=k[i+1];if(t<=b){const f=Math.max(0,(t-a)/(b-a)),e=f*f*(3-2*f);return pa.clone().lerp(pb,e)}}return k[k.length-1][1].clone()};
+ if(D.anim){const t=(now-D.anim.t0)/1000;D.stp.position.copy(path(t,[[0,H],[.16,U],[.38,O],[.45,M],[.57,O],[.79,U],[.91,H]]));
+  if(t>=.45&&!D.mark.visible){D.mark.material.color.set(D.anim.admit?0x3fa34d:0xc0392b);D.mark.visible=true}
+  if(t>=.75)D.pap.position.copy(path(t,[[.75,PH],[1.15,SL]]));if(t>=1.15){D.pap.visible=false;D.anim=null}}
+ else if(D.inAt){const t=(now-D.inAt)/1000;D.pap.position.copy(path(t,[[0,SL],[.45,PH]]));if(t>.45)D.inAt=0}}
 function frame(now){
+ deskAnim(now);
  const dt=Math.min(.05,(now-last)/1000);last=now;
  if(!NET.guest){
  if(phase==='shift'&&!cine&&!townOn){clock=Math.min(1439,clock+dt*720/900*DF().clk*(1+Math.max(0,G.day-3)*.015));hud()}
@@ -1578,7 +1594,7 @@ function frame(now){
   const[tx,tz]=i===0?[0,.2]:[-1.4,-5-(i-1)*2.2];
   const arrived=step(t,tx,tz,dt);
   if(i>0&&arrived&&t.runner&&cur&&phase==='shift'&&!t.state&&R()<dt*.35)dash.push(t);
-  if(i===0&&arrived&&phase==='shift'&&!cur&&!t.state){t.state='desk';cur=t;decided=false;S.paper();if(bribeAt>=0&&stats&&stats.seen===bribeAt&&t.fault&&!t.vip){bribeAt=-1;offerBribe(t)}const miss=['nopass','noid','nomanifest'].includes(t.fault)||t.fix==='hidden';if(t.who==='samir'&&BDAY&&!G.flags.cake){G.flags.cake=G.day;G.coins+=5;(G.flags.lol=G.flags.lol||[]).push('cake');news('samBday');S.coin();setTimeout(()=>verdict('ok',T('Happy birthday, Samir!'),'Samir gives you a slice of birthday cake and 5 coins. Tonight\'s food is free.'),60)}say(t.who==='samir'?(BDAY?'It is my birthday today! Samir is in a generous mood. Here, have some cake.':pick(['Samir. Importer. Exporter. Mostly importer. Want to see something special?','My friend! Samir has a permit and a pack full of wonders. Do not tell the Warden which wonders.'])):t.who==='lol'?pick(['Psst. Lolfunking. VIP. The most VIP. Want to buy something?','Gatekeeper, my friend! Permit\'s real. Mostly. Have a look at my wares.','You look like someone who needs a gemstone. Everybody needs a gemstone.']):t.who==='bandit'?pick(['Bandit®Pepega. VIP. The ® is silent. Spacelorian said you were cool.','Evening, gatekeeper. Same permit as my associate. You know the one. Tall, stars, purrs a bit.']):t.vip?(t.ap.cats?'Ah, my favourite gatekeeper! Permit, as always. Ignore the purring.':'Good day! Spacelorian, Honoured Friend of the Warden. My permit. No need to look at anything else.'):t.ap.mimic&&R()<.5?'Hello… fellow human.':t.refugee?pick(['Please. We had to leave everything behind.','I have nowhere else to go.']):miss?'Here you go. That\'s everything, I think.':pick(HELLO),t.name);renderDocs();verdict('info',T('Next'),`${t.name} is at the window.`);if(tutOn())setTimeout(tutStart,600)}
+  if(i===0&&arrived&&phase==='shift'&&!cur&&!t.state){t.state='desk';cur=t;decided=false;S.paper();papersIn();if(bribeAt>=0&&stats&&stats.seen===bribeAt&&t.fault&&!t.vip){bribeAt=-1;offerBribe(t)}const miss=['nopass','noid','nomanifest'].includes(t.fault)||t.fix==='hidden';if(t.who==='samir'&&BDAY&&!G.flags.cake){G.flags.cake=G.day;G.coins+=5;(G.flags.lol=G.flags.lol||[]).push('cake');news('samBday');S.coin();setTimeout(()=>verdict('ok',T('Happy birthday, Samir!'),'Samir gives you a slice of birthday cake and 5 coins. Tonight\'s food is free.'),60)}say(t.who==='samir'?(BDAY?'It is my birthday today! Samir is in a generous mood. Here, have some cake.':pick(['Samir. Importer. Exporter. Mostly importer. Want to see something special?','My friend! Samir has a permit and a pack full of wonders. Do not tell the Warden which wonders.'])):t.who==='lol'?pick(['Psst. Lolfunking. VIP. The most VIP. Want to buy something?','Gatekeeper, my friend! Permit\'s real. Mostly. Have a look at my wares.','You look like someone who needs a gemstone. Everybody needs a gemstone.']):t.who==='bandit'?pick(['Bandit®Pepega. VIP. The ® is silent. Spacelorian said you were cool.','Evening, gatekeeper. Same permit as my associate. You know the one. Tall, stars, purrs a bit.']):t.vip?(t.ap.cats?'Ah, my favourite gatekeeper! Permit, as always. Ignore the purring.':'Good day! Spacelorian, Honoured Friend of the Warden. My permit. No need to look at anything else.'):t.ap.mimic&&R()<.5?'Hello… fellow human.':t.refugee?pick(['Please. We had to leave everything behind.','I have nowhere else to go.']):miss?'Here you go. That\'s everything, I think.':pick(HELLO),t.name);renderDocs();verdict('info',T('Next'),`${t.name} is at the window.`);if(tutOn())setTimeout(tutStart,600)}
  });
  for(const w of walkers){const p=w.path[0];if(p&&step(w,p[0],p[1],dt))w.path.shift();if(!w.path.length){w.gone=1;if(w.m)W3.scene.remove(w.m.g)}}
  walkers=walkers.filter(w=>!w.gone);
