@@ -1556,8 +1556,19 @@ function addQueue(z=-40){if(spawned>=quota())return;spawned++;const vip=(G.day==
  const bvip=!vip&&((G.day===4&&spawned===3)||banditNext||(G.endless&&G.day>4&&!banditToday&&spawned>1&&R()<.08));if(bvip){banditToday=true;banditNext=false}
  const lvip=!vip&&!bvip&&!lolToday&&((G.day===2&&spawned===2)||(G.endless&&G.day>2&&spawned>1&&R()<.08));if(lvip)lolToday=true;
  const svip=!vip&&!bvip&&!lvip&&!samToday&&((G.day===5&&spawned===2)||(BDAY&&spawned===Math.min(4,quota()))||(G.endless&&G.day>5&&spawned>1&&R()<.06));if(svip)samToday=true;
- const t=vip?spacelorian():bvip?bandit():lvip?lolfunking():svip?samir():traveller();t.id=++uid;t.x=-1.4;t.z=z;t.ph=R()*6;if(W3){t.m=buildPerson(t.ap);W3.scene.add(t.m.g);const sz=bodySize(t);t.m.g.scale.multiply(new THREE.Vector3(sz[0],sz[1],sz[0]))}queue.push(t)}
+ const t=vip?spacelorian():bvip?bandit():lvip?lolfunking():svip?samir():traveller();t.id=++uid;t.x=-1.4;t.z=z;t.ph=R()*6;if(W3){t.m=buildPerson(t.ap);W3.scene.add(t.m.g);const sz=bodySize(t);t.m.g.scale.multiply(new THREE.Vector3(sz[0],sz[1],sz[0]));addCompanion(t,sz)}queue.push(t)}
 // how a traveller is built: height and weight from their ID card (VIPs keep their own build)
+// some travellers bring a child or a dog (only for show: a separate random source, so the game itself is unchanged)
+function addCompanion(t,sz){if(t.vip||Math.random()>.12)return;const M=Math.random,pk=a=>a[Math.floor(M()*a.length)];
+ if(M()<.6){const k=buildPerson({skin:pk(SKIN),hair:pk(HAIR),shirt:pk(SHIRT),pants:pk(PANTS),hat:pk([0,1,2]),beard:false,style:M()<.5?0:1});k.g.scale.set(.56*1.075/sz[0],.56*1.075/sz[1],.56*1.075/sz[0]);k.g.position.set(.62/sz[0],0,.05);t.m.g.add(k.g);t.m.kid=k}
+ else{const d=buildDog();d.g.scale.set(1/sz[0],1/sz[1],1/sz[0]);d.g.position.set(-.62/sz[0],0,.1);t.m.g.add(d.g);t.m.dog=d}}
+function buildDog(){if(!PMAT)PMAT=new THREE.MeshLambertMaterial({vertexColors:true});const c=[['#8a5a30','#6e4422'],['#2a2a2e','#1a1a1e'],['#e8e2d0','#c8b8a0'],['#c8903a','#a8702a']][Math.floor(Math.random()*4)];
+ const g=new THREE.Group(),body=new THREE.Group();g.add(body);const parts=new Map(),pb=(n,...a)=>{if(!parts.has(n))parts.set(n,[]);parts.get(n).push(a)};
+ pb(body,.22,.22,.52,c[0],0,.42,0);pb(body,.2,.2,.22,c[0],0,.55,.32);pb(body,.12,.1,.12,c[1],0,.5,.48);pb(body,.05,.04,.03,'#1b1b1e',0,.53,.55);
+ for(const x of[-.075,.075]){pb(body,.05,.12,.05,c[1],x,.64,.3);pb(body,.035,.035,.02,'#1b1b1e',x*.8,.6,.43)}
+ const legs=[[-.07,.19],[.07,.19],[-.07,-.19],[.07,-.19]].map(([x,z])=>{const j=new THREE.Group();j.position.set(x,.32,z);g.add(j);pb(j,.06,.32,.06,c[1],0,-.16,0);return j});
+ const tail=new THREE.Group();tail.position.set(0,.5,-.26);g.add(tail);pb(tail,.04,.2,.04,c[0],0,.08,-.05,0);
+ for(const[n,l]of parts)n.add(new THREE.Mesh(mergeBoxes(l),PMAT));return{g,body,legs,tail,ph:Math.random()*9}}
 function bodySize(t){if(t.vip||!t.docs||!t.docs.id)return[1,1];const h=t.height||t.docs.id.height||175,b=(t.body||72)/((h/100)**2);return[Math.min(1.22,Math.max(.88,1+(b-23)*.03)),Math.min(1.1,Math.max(.86,h/176))]}
 function clearPeople(){clearActors();if(W3){for(const t of[...queue,...walkers,...runners])if(t.m)W3.scene.remove(t.m.g);for(const b of bolts)W3.scene.remove(b.m)}queue=[];walkers=[];runners=[];bolts=[]}
 let runners=[],bolts=[],reload=0,skipClick=false;
@@ -1594,6 +1605,8 @@ function pose(t,now){
  if(m.hatG)m.hatG.visible=!t.hatOff;if(m.slimeTop)m.slimeTop.visible=!!t.hatOff;
  const reacting=(t.reactT||0)>now,want=reacting?0:t.walk?t.face:(t.turnT>0?Math.PI:(t.guard?t.idleFace||0:0)),c=m.g.rotation.y,d=((want-c+Math.PI*3)%(Math.PI*2))-Math.PI;m.g.rotation.y=c+d*.2;
  m.hL.rotation.x=sw;m.hR.rotation.x=-sw;m.sL.rotation.x=-sw*.8;m.sR.rotation.x=sw*.8;
+ if(m.kid){m.kid.hL.rotation.x=sw;m.kid.hR.rotation.x=-sw;m.kid.sL.rotation.x=-sw*.8;m.kid.sR.rotation.x=sw*.8}
+ if(m.dog){const d=m.dog,k=now/1000+d.ph,dw=t.walk?Math.sin(k*14)*.5:0;d.legs[0].rotation.x=d.legs[3].rotation.x=dw;d.legs[1].rotation.x=d.legs[2].rotation.x=-dw;d.tail.rotation.z=Math.sin(k*(t.walk?12:7))*.6;d.tail.rotation.x=-.6;d.body.position.y=t.walk?Math.abs(Math.sin(k*14))*.03:Math.sin(k*3)*.008}
  // talking: the mouth opens and closes, a hand gestures; otherwise the head glances around, they breathe and blink
  if(m.hd){const tt=now/1000+(t.ph||0)*3,tk=(t.talkT||0)>now;
   m.mo.scale.y+=((tk?.35+.65*Math.abs(Math.sin(tt*13))*Math.abs(Math.sin(tt*4.3+1)):.02)-m.mo.scale.y)*.5;
