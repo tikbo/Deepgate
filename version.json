@@ -14,9 +14,16 @@
       ]
     },
     "android": {
-      "version": "1.12.0",
+      "version": "2.5.1",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.1",
+          "notes": [
+            "Better graphics: flickering torch flames with embers, dust drifting in the booth light, a light over your window and richer colours.",
+            "The phone version now has the same version number as Deepgate for Windows, Mac and Linux."
+          ]
+        },
         {
           "version": "1.12.0",
           "notes": [
@@ -41,9 +48,17 @@
       ]
     },
     "native": {
-      "version": "2.5.0",
+      "version": "2.5.1",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.1",
+          "notes": [
+            "The wooden booth is back: plank walls, a big window onto the tunnel, a tear-off calendar with today's date and a glowing scale display, with a hanging lamp inside and a light on the traveller.",
+            "The iron gate now sits in the tunnel wall beside the window, with lanterns and the Lanternhold sign. Admitted travellers walk through it into town.",
+            "Lanternhold glows: lanterns with real flames along the street, glowing crystals on the roofs, smoking chimneys, candles on the tables and fires in the stoves and fireplaces."
+          ]
+        },
         {
           "version": "2.5.0",
           "notes": [
