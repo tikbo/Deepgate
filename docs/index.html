@@ -979,7 +979,7 @@ function endShift(){
  const ot=Math.max(0,Math.ceil((clock-1080-DF().ot)/(G.day>=21?20:30)));G.coins-=ot;
  const RR=G.run||(G.run={days:0,seen:0,ok:0,cites:0,stopped:0,escaped:0,earned:0});RR.days++;RR.seen+=stats.seen;RR.ok+=stats.ok;RR.cites+=stats.cites;RR.stopped+=stats.stopped;RR.escaped+=stats.escaped;RR.earned+=stats.ok*PAY+stats.bonus;
  const draw=()=>{const cost=BILLS.filter(b=>$('b_'+b.k)?.checked).reduce((a,b)=>a+billC(b),0)+UPS.filter(u=>$('u_'+u.k)?.checked).reduce((a,u)=>a+u.c,0),left=G.coins-cost,short=cost>0&&left<0;$('tot').textContent=left;$('sleep').disabled=short;$('short').hidden=!short};
- overlay(`<h2>${T('Shift over')}</h2><p class="sub">Day ${G.day} · ${fmt(today())}</p>
+ overlay(`<h2>${T('Shift over')}</h2>${stats.seen?`<div style="font-size:34px;color:#b8860b;letter-spacing:4px;line-height:1">${'★'.repeat(stats.cites?stats.cites===1?2:1:3)}${'☆'.repeat(stats.cites?stats.cites===1?1:2:0)}</div>`:''}<p class="sub">Day ${G.day} · ${fmt(today())}</p>
   <div class="row"><span>${T('Travellers handled')}</span><span>${stats.seen}</span></div>
   <div class="row"><span>${T('Correct')}</span><span>${stats.ok} × ${PAY} = +${stats.ok*PAY}</span></div>
   <div class="row"><span>${T('Documented refusals')}</span><span>+${stats.bonus}</span></div>
