@@ -14,9 +14,17 @@
       ]
     },
     "android": {
-      "version": "2.5.2",
+      "version": "2.5.3",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.3",
+          "notes": [
+            "More detailed characters: ears, noses, mouths, eyebrows, eyes with whites and pupils, hair with a fringe, collars, belts, boots, hands, and outfits with buttons, waistcoats and satchels.",
+            "New looks for the VIPs: Spacelorian, Lolfunking, Bandit®Pepega and Samir.",
+            "Characters come alive: their mouth moves and they gesture when they talk, they glance around while they wait, breathe, blink and swing their arms when they walk."
+          ]
+        },
         {
           "version": "2.5.2",
           "notes": [
@@ -55,9 +63,18 @@
       ]
     },
     "native": {
-      "version": "2.5.2",
+      "version": "2.5.3",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.3",
+          "notes": [
+            "More detailed characters: ears, noses, mouths, eyebrows, eyes with whites and pupils, hair with a fringe, collars, belts, boots, hands, and outfits with buttons, waistcoats and satchels.",
+            "New looks for the VIPs: Spacelorian, Lolfunking, Bandit®Pepega and Samir.",
+            "Characters come alive: their mouth moves and they gesture when they talk, they glance around while they wait, breathe, blink and swing their arms when they walk.",
+            "In town, the person you talk to talks back."
+          ]
+        },
         {
           "version": "2.5.2",
           "notes": [
