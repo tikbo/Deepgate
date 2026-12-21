@@ -14,9 +14,16 @@
       ]
     },
     "android": {
-      "version": "1.11.0",
+      "version": "1.12.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "1.12.0",
+          "notes": [
+            "Samir has a long, floppy tongue.",
+            "Fix: a traveller with two problems in their papers could stop the queue."
+          ]
+        },
         {
           "version": "1.11.0",
           "notes": [
@@ -34,9 +41,23 @@
       ]
     },
     "native": {
-      "version": "2.4.0",
+      "version": "2.5.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.0",
+          "notes": [
+            "Better graphics: stone, cobble, wood, brick and roof-tile textures, filmic lighting with a soft glow, flickering torch flames with embers, and dust in the booth light.",
+            "Walk out of your booth into Lanternhold, and back in through the Deepgate door.",
+            "Furnished interiors: walk into the shops, the bar, the Warden's office, the observatory, your home and the residents' houses.",
+            "Signboards over every door, and the mouse steers the camera in town (Tab frees the pointer).",
+            "Better lighting in and around the booth, and the iron gate now lifts to let travellers through.",
+            "Esc opens a pause menu with Resume, Settings, Save game, Main menu and Exit game.",
+            "Samir has a long, floppy tongue.",
+            "Fixes: the pixel font now shows in the installed game (no more cut-off buttons), readable upgrade boxes, the game icon on the taskbar, travellers no longer walk through walls.",
+            "Smoother: the tunnel draws far fewer objects, and frames over 1/60 s are gone on a typical graphics card."
+          ]
+        },
         {
           "version": "2.4.0",
           "notes": [
