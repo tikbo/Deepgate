@@ -1521,7 +1521,7 @@ function buildPerson(ap){
   if(spa){pb(j,.18,.26,.22,shirt,0,-.13,0);pb(j,.15,.32,.18,dk(skin,.04),0,-.41,0)}
   else if(lol){pb(j,.18,.5,.22,'#8a6a4a',0,-.27,0);pb(j,.19,.06,.23,'#6e5236',0,-.52,0)}
   else{pb(j,.16,.54,.2,shirt,0,-.27,0);pb(j,.17,.06,.21,dk(shirt,.3),0,-.55,0)}
-  pb(j,.14,.14,.16,skin,0,-.64,.01)}
+  pb(j,.14,.14,.16,skin,0,-.64,.01);if(j===sL&&hair==='#e8e2d0'&&hs%2===0&&!spa&&!lol&&!ban&&!sam){pb(j,.04,.84,.04,'#5a3a1e',0,-1.04,.08);pb(j,.04,.04,.12,'#4a2f1a',0,-.64,.05);g.userData.cane=1}}
  // head (it turns on its own; the mouth opens while they talk; the eyes blink)
  const hd=new THREE.Group();g.add(hd);const skH=skin;
  pb(hd,.5,.5,.48,skH,0,1.75,0);if(!spa&&!lol&&!ban&&!sam)pb(hd,.18,.06,.18,dk(skH,.15),0,1.51,0);
@@ -1610,7 +1610,7 @@ function bolt(target,live){
 cv.addEventListener('pointerdown',e=>{if(runners.some(r=>!r.down&&!r.done)){skipClick=true;const b=cv.getBoundingClientRect();fire(e.clientX-b.left,e.clientY-b.top)}});
 $('fireBtn').addEventListener('click',e=>{e.stopPropagation();fire()});
 addEventListener('keydown',e=>{if(!qteOn&&keyIs(e,'fire')&&$('modal').hidden&&$('ov').hidden)fire()});
-function step(t,tx,tz,dt,sp=2.6){const dx=tx-t.x,dz=tz-t.z,d=Math.hypot(dx,dz);if(d<.03){t.walk=false;return true}const s=Math.min(d,dt*sp);t.x+=dx/d*s;t.z+=dz/d*s;t.walk=true;t.face=Math.atan2(dx,dz);const b=Math.floor(t.ph*8/Math.PI);t.ph+=dt;if(Math.floor(t.ph*8/Math.PI)!==b){const v=1-Math.hypot(t.x,t.z-6.4)/26;if(v>0)S.step(v)}return false}
+function step(t,tx,tz,dt,sp=2.6){if(t.m&&t.m.g.userData.cane)sp*=.72;const dx=tx-t.x,dz=tz-t.z,d=Math.hypot(dx,dz);if(d<.03){t.walk=false;return true}const s=Math.min(d,dt*sp);t.x+=dx/d*s;t.z+=dz/d*s;t.walk=true;t.face=Math.atan2(dx,dz);const b=Math.floor(t.ph*8/Math.PI);t.ph+=dt;if(Math.floor(t.ph*8/Math.PI)!==b){const v=1-Math.hypot(t.x,t.z-6.4)/26;if(v>0)S.step(v)}return false}
 function pose(t,now){
  if(!t.m)return;const m=t.m,sw=t.walk?Math.sin(t.ph*8)*.6:0;
  m.g.position.set(t.x,(t.walk?Math.abs(Math.sin(t.ph*8))*.05:0)+(t.cy||0),t.z);if(t.down)m.g.rotation.x=-(t.fall||0)*Math.PI/2;
