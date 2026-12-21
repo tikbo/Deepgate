@@ -626,7 +626,8 @@ function forgedReg(){const s=genuine('Registry'),k=ri(0,2);if(k===0)s.shape='lan
 function fault(t,f,td,second){
  const d=t.docs,P=t.refugee?d.writ:d.pass,add=(k,n)=>{t.pack[k]=(t.pack[k]||0)+n;t.scale+=n*KG[k]};
  // a second fault can only change papers that are still there (the first may have removed the pass or the ID)
- if(['expired','sealtype','name','passno'].includes(f)&&!P)return;
+ if(['expired','sealtype','name','passno','uv'].includes(f)&&!P)return;
+ if(['passno','revoked'].includes(f)&&!d.pass)return;
  if(['passno','face'].includes(f)&&!d.id)return;
  switch(f){
   case'nopass':delete d.pass;break;
