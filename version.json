@@ -14,9 +14,36 @@
       ]
     },
     "android": {
-      "version": "3.0.1",
+      "version": "3.1.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.1.0",
+          "notes": [
+            "Errands: residents with a gold “!” ask you to fetch something, for coins and a heart",
+            "A livelier street: market stalls, barrels and crates, and a well",
+            "Crash reports: if the game ever closes unexpectedly, a report is sent so it can be fixed (Settings can switch it off)",
+            "Vibration when you stamp, get a citation, or a runner starts (Settings can switch it off)"
+          ],
+          "notes2": [
+            {
+              "b": "Errands:",
+              "t": "residents with a gold “!” ask you to fetch something, for coins and a heart"
+            },
+            {
+              "b": "A livelier street:",
+              "t": "market stalls, barrels and crates, and a well"
+            },
+            {
+              "b": "Crash reports:",
+              "t": "if the game ever closes unexpectedly, a report is sent so it can be fixed (Settings can switch it off)"
+            },
+            {
+              "b": "Vibration",
+              "t": "when you stamp, get a citation, or a runner starts (Settings can switch it off)"
+            }
+          ]
+        },
         {
           "version": "3.0.1",
           "notes": [
@@ -158,9 +185,36 @@
       ]
     },
     "native": {
-      "version": "3.0.1",
+      "version": "3.1.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.1.0",
+          "notes": [
+            "Errands: residents with a gold “!” ask you to fetch something, for coins and a heart",
+            "A livelier street: market stalls, barrels and crates, and a well",
+            "Crash reports: if the game ever closes unexpectedly, a report is sent so it can be fixed (Settings can switch it off)",
+            "Fix: the Deepgate icon now shows reliably in the Windows taskbar"
+          ],
+          "notes2": [
+            {
+              "b": "Errands:",
+              "t": "residents with a gold “!” ask you to fetch something, for coins and a heart"
+            },
+            {
+              "b": "A livelier street:",
+              "t": "market stalls, barrels and crates, and a well"
+            },
+            {
+              "b": "Crash reports:",
+              "t": "if the game ever closes unexpectedly, a report is sent so it can be fixed (Settings can switch it off)"
+            },
+            {
+              "b": "Fix:",
+              "t": "the Deepgate icon now shows reliably in the Windows taskbar"
+            }
+          ]
+        },
         {
           "version": "3.0.1",
           "notes": [
