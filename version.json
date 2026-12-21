@@ -14,9 +14,16 @@
       ]
     },
     "android": {
-      "version": "2.5.1",
+      "version": "2.5.2",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.2",
+          "notes": [
+            "Midwinter: from 15 December to 6 January the booth has a garland with coloured lights over the window and a little tree on the counter.",
+            "Fix: a traveller with a forged-seal problem and no pass could stop the queue."
+          ]
+        },
         {
           "version": "2.5.1",
           "notes": [
@@ -48,9 +55,17 @@
       ]
     },
     "native": {
-      "version": "2.5.1",
+      "version": "2.5.2",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.2",
+          "notes": [
+            "Midwinter: from 15 December to 6 January the booth has a garland with coloured lights over the window and a little tree on the counter, and Lanternhold has lights along every roof and a big tree with a star and presents in the street.",
+            "Travellers and townsfolk come alive: they turn to face where they walk, swing their arms, bob as they walk, breathe while they wait and blink.",
+            "Fix: a traveller with a forged-seal problem and no pass could stop the queue."
+          ]
+        },
         {
           "version": "2.5.1",
           "notes": [
