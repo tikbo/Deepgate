@@ -14,9 +14,16 @@
       ]
     },
     "android": {
-      "version": "2.5.3",
+      "version": "2.5.4",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.4",
+          "notes": [
+            "Two stamps: a green one with a tick to admit, a red one with a cross to turn away.",
+            "Your hand picks up the right stamp, slams it on the papers and puts it back; the papers go back through the window and the next traveller's slide in."
+          ]
+        },
         {
           "version": "2.5.3",
           "notes": [
@@ -63,9 +70,18 @@
       ]
     },
     "native": {
-      "version": "2.5.3",
+      "version": "2.5.4",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "2.5.4",
+          "notes": [
+            "Two stamps: a green one with a tick to admit, a red one with a cross to turn away.",
+            "Your hand picks up the right stamp, slams it on the papers and puts it back; the papers go back through the window and the next traveller's slide in.",
+            "Voices: everyone who speaks babbles in a voice of their own, in time with their moving mouth.",
+            "Footsteps: hear travellers walking up to the window, and your own steps in town."
+          ]
+        },
         {
           "version": "2.5.3",
           "notes": [
