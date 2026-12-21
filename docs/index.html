@@ -1463,6 +1463,12 @@ function init3D(){
   B(por,0xb08a2a,.55,.64,.04,0,0,0);B(por,0x4a2a3a,.46,.55,.045,0,0,-.005);B(por,0xe0b08a,.22,.24,.05,0,-.02,-.01);B(por,0x1b1b2a,.28,.09,.055,0,.13,-.012);B(por,0x1b1b2a,.2,.045,.055,0,.17,-.012);
   B(por,0x9a9aa4,.17,.04,.055,0,-.075,-.012);for(const x of[-.055,.055])B(por,0x1b1b2a,.032,.032,.055,x,.02,-.012);B(por,0x3a3a5a,.46,.15,.05,0,-.21,-.01);B(por,0xe8b93a,.05,.05,.055,-.1,-.19,-.012,1);
   W3.decor={dc,tail,cb,leaves}}
+ // now and then a few bats flap along under the tunnel roof, from the deep end towards the booth
+ {const bats=[];for(let i=0;i<3;i++){const g=new THREE.Group();g.visible=false;g.scale.setScalar(1.7);scene.add(g);const m=new THREE.MeshLambertMaterial({color:0x1a1418}),wm=new THREE.MeshLambertMaterial({color:0x241a22});
+   const b=new THREE.Mesh(BOX,m);b.scale.set(.12,.08,.16);g.add(b);const ws=[-1,1].map(sx=>{const w=new THREE.Group();w.position.x=sx*.06;g.add(w);const o=new THREE.Mesh(BOX,wm);o.scale.set(.26,.015,.14);o.position.x=sx*.13;w.add(o);return w});
+   for(const ex of[-.03,.03]){const e=new THREE.Mesh(BOX,new THREE.MeshBasicMaterial({color:0xff5040}));e.scale.set(.02,.02,.01);e.position.set(ex,.02,.085);g.add(e)}
+   bats.push({g,ws,t:-99,ph:Math.random()*6,x:0,y:4})}
+  W3.bats={list:bats,wait:8}}
  // the height chart behind the traveller at the window: marks every 2 cm, numbers every 10 cm (a 176 cm traveller is 2.27 tall here)
  {const K=2.27/176,c=document.createElement('canvas');c.width=64;c.height=512;const g=c.getContext('2d');g.fillStyle='#e8dcc0';g.fillRect(0,0,64,512);
   for(let cm=130;cm<=210;cm+=2){const y=512-(cm-130)/80*512,big=cm%10===0;g.fillStyle=cm%20===0?'#7a2a1a':'#2a1d12';g.fillRect(0,y-1,big?30:14,big?3:2);if(big&&cm>130&&cm<210){g.font='bold 17px monospace';g.fillText(String(cm),31,y+6)}}
@@ -1632,6 +1638,8 @@ function deskAnim(now){if(!W3||!W3.desk)return;const D=W3.desk,V=(x,y,z)=>new TH
  else if(D.inAt){const t=(now-D.inAt)/1000;D.pap.position.copy(path(t,[[0,SL],[.45,PH]]));if(t>.45)D.inAt=0}}
 function frame(now){
  deskAnim(now);
+ if(W3&&W3.bats){const B=W3.bats,dts=Math.min(.05,(now-(B.last||now))/1000);B.last=now;B.wait-=dts;if(B.wait<=0){B.wait=14+Math.random()*20;const x0=-1.5+Math.random()*3;B.list.forEach((b,i)=>{b.t=-i*.35;b.x=x0-.6+Math.random()*1.2;b.y=3.4+Math.random()*1})}
+  for(const b of B.list){if(b.t<-50)continue;b.t+=dts;if(b.t<0)continue;const z=-40+b.t*9;if(z>2){b.g.visible=false;b.t=-99;continue}const k=now/1000*16+b.ph;b.g.visible=true;b.g.position.set(b.x+Math.sin(b.t*2.3+b.ph)*.6,b.y+Math.sin(b.t*3.1)*.25,z);b.ws[0].rotation.z=Math.sin(k)*.9;b.ws[1].rotation.z=-Math.sin(k)*.9}}
  if(W3&&W3.decor){const D=W3.decor,up=(typeof G!=='undefined'&&G&&G.up)||{};for(const k in D.dc)D.dc[k].visible=!!up[k];if(up.cat){D.tail.rotation.y=Math.sin(now/1000*1.3)*.5+Math.sin(now/1000*.37)*.2;D.cb.scale.y=1+Math.sin(now/1000*2.2)*.04}if(up.fern)D.leaves.forEach((l,i)=>l.rotation.z=Math.sin(now/1000*.8+i)*.06)}
  const dt=Math.min(.05,(now-last)/1000);last=now;
  if(!NET.guest){
