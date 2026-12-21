@@ -14,9 +14,70 @@
       ]
     },
     "android": {
-      "version": "2.5.4",
+      "version": "3.0.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.0.0",
+          "notes": [
+            "A real app: made for phones held upright; steer through town with your finger",
+            "Achievements: 12 to earn",
+            "Secret inspections: catch the Warden's undercover inspector",
+            "The height chart: a new check from day 9",
+            "Booth decorations: a cat you can pet, a fern and a portrait",
+            "Livelier travellers: built like their ID card, with children, dogs and walking sticks; they hand over papers, wave and shake their head",
+            "More atmosphere: bats, tunnel sounds, a mug of tea and light that changes through the shift",
+            "Stars for every shift",
+            "A brighter town: sit on chairs, shops show their goods and furniture is solid",
+            "Controller support",
+            "Fixes: the update message now always shows, and a rare crash"
+          ],
+          "notes2": [
+            {
+              "b": "A real app:",
+              "t": "made for phones held upright; steer through town with your finger"
+            },
+            {
+              "b": "Achievements:",
+              "t": "12 to earn"
+            },
+            {
+              "b": "Secret inspections:",
+              "t": "catch the Warden's undercover inspector"
+            },
+            {
+              "b": "The height chart:",
+              "t": "a new check from day 9"
+            },
+            {
+              "b": "Booth decorations:",
+              "t": "a cat you can pet, a fern and a portrait"
+            },
+            {
+              "b": "Livelier travellers:",
+              "t": "built like their ID card, with children, dogs and walking sticks; they hand over papers, wave and shake their head"
+            },
+            {
+              "b": "More atmosphere:",
+              "t": "bats, tunnel sounds, a mug of tea and light that changes through the shift"
+            },
+            {
+              "b": "Stars",
+              "t": "for every shift"
+            },
+            {
+              "b": "A brighter town:",
+              "t": "sit on chairs, shops show their goods and furniture is solid"
+            },
+            {
+              "b": "Controller support"
+            },
+            {
+              "b": "Fixes:",
+              "t": "the update message now always shows, and a rare crash"
+            }
+          ]
+        },
         {
           "version": "2.5.4",
           "notes": [
@@ -70,9 +131,65 @@
       ]
     },
     "native": {
-      "version": "2.5.4",
+      "version": "3.0.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.0.0",
+          "notes": [
+            "Achievements: 12 to earn",
+            "Secret inspections: catch the Warden's undercover inspector",
+            "The height chart: a new check from day 9",
+            "Booth decorations: a cat you can pet, a fern and a portrait",
+            "Livelier travellers: built like their ID card, with children, dogs and walking sticks; they hand over papers, wave and shake their head",
+            "More atmosphere: bats, tunnel sounds, a mug of tea and light that changes through the shift",
+            "Stars for every shift",
+            "A brighter town: sit on chairs, shops show their goods and furniture is solid",
+            "Controller support",
+            "Fix: a rare crash"
+          ],
+          "notes2": [
+            {
+              "b": "Achievements:",
+              "t": "12 to earn"
+            },
+            {
+              "b": "Secret inspections:",
+              "t": "catch the Warden's undercover inspector"
+            },
+            {
+              "b": "The height chart:",
+              "t": "a new check from day 9"
+            },
+            {
+              "b": "Booth decorations:",
+              "t": "a cat you can pet, a fern and a portrait"
+            },
+            {
+              "b": "Livelier travellers:",
+              "t": "built like their ID card, with children, dogs and walking sticks; they hand over papers, wave and shake their head"
+            },
+            {
+              "b": "More atmosphere:",
+              "t": "bats, tunnel sounds, a mug of tea and light that changes through the shift"
+            },
+            {
+              "b": "Stars",
+              "t": "for every shift"
+            },
+            {
+              "b": "A brighter town:",
+              "t": "sit on chairs, shops show their goods and furniture is solid"
+            },
+            {
+              "b": "Controller support"
+            },
+            {
+              "b": "Fix:",
+              "t": "a rare crash"
+            }
+          ]
+        },
         {
           "version": "2.5.4",
           "notes": [
