@@ -1440,8 +1440,9 @@ function init3D(){
   const pap=new THREE.Group();pap.position.set(-.6,1.12,3.75);scene.add(pap);add(pap,L(0xefe3c8),.55,.02,.4,0,.01,0);const p2=add(pap,L(0xe2d4b4),.48,.012,.34,.03,.025,-.02);p2.rotation.y=.12;
   for(let k=0;k<4;k++)add(pap,L(0x6a5a48),.32-(k%2)*.08,.004,.022,-.04,.033,-.11+k*.065);
   const mark=add(pap,L(0x3fa34d),.15,.004,.11,.13,.036,.09);mark.visible=false;
-  const stp=new THREE.Group();stp.position.set(1.25,1.12,3.75);scene.add(stp);add(stp,L(0x3a2414),.22,.055,.18,0,.028,0);add(stp,L(0xb0231a),.11,.2,.11,0,.15,0);add(stp,L(0x8a1a12),.18,.08,.18,0,.28,0);
-  W3.desk={pap,stp,mark,anim:null,inAt:0}}
+  const stps={};for(const ok of[true,false]){const st=new THREE.Group();st.position.set(ok?1.05:1.5,1.12,3.75);scene.add(st);stps[ok]=st;const hand=new THREE.Group();hand.visible=false;st.add(hand);st.userData.hand=hand;add(hand,L(0xe0a370),.16,.12,.18,0,.34,.02);add(hand,L(0xd29560),.05,.05,.08,-.09,.32,.05);const arm=new THREE.Group();arm.position.set(0,.35,.08);arm.rotation.set(.12,.4,0);hand.add(arm);add(arm,L(0x34436a),.23,.21,.06,0,0,.05);add(arm,L(0x4a5c84),.22,.2,1.6,0,0,.85);add(st,L(0x3a2414),.22,.055,.18,0,.028,0);add(st,L(ok?0x2f8a3e:0xb0231a),.11,.2,.11,0,.15,0);add(st,L(ok?0x22682e:0x8a1a12),.18,.08,.18,0,.28,0);
+   if(ok){add(st,L(0xeaf6e0),.03,.012,.07,-.03,.325,.01).rotation.y=.7;add(st,L(0xeaf6e0),.03,.012,.11,.02,.325,-.005).rotation.y=-.6}else{add(st,L(0xfbe6e2),.03,.012,.12,0,.325,0).rotation.y=.785;add(st,L(0xfbe6e2),.03,.012,.12,0,.325,0).rotation.y=-.785}}
+  W3.desk={pap,stps,mark,anim:null,inAt:0}}
  W3.fx=fxParticles(scene,torches);
  applyQuality();
  try{renderer.compile(scene,cam)}catch{}
@@ -1575,13 +1576,15 @@ function pose(t,now){
  if(m.drop){const p=(now/700+t.ph)%1;m.drop.position.y=.9-p*.88;m.drop.visible=p<.95}
 }
 let last=performance.now(),gateWas=false;
-function deskStamp(admit){if(!W3||!W3.desk)return S.stamp(admit);W3.desk.anim={t0:performance.now(),admit};setTimeout(()=>S.stamp(admit),450)}
+function deskStamp(admit){if(!W3||!W3.desk)return S.stamp(admit);W3.desk.anim={t0:performance.now(),admit};setTimeout(()=>S.stamp(admit),550)}
 function papersIn(){if(!W3||!W3.desk)return;const D=W3.desk;D.anim=null;D.inAt=performance.now();D.pap.visible=true;D.mark.visible=false}
-function deskAnim(now){if(!W3||!W3.desk)return;const D=W3.desk,V=(x,y,z)=>new THREE.Vector3(x,y,z),H=V(1.25,1.12,3.75),U=V(1.25,1.52,3.75),O=V(-.47,1.52,3.84),M=V(-.47,1.15,3.84),PH=V(-.6,1.12,3.75),SL=V(0,1.17,3.05);
+function deskAnim(now){if(!W3||!W3.desk)return;const D=W3.desk,V=(x,y,z)=>new THREE.Vector3(x,y,z),hx=D.anim&&!D.anim.admit?1.5:1.05,H=V(hx,1.12,3.75),U=V(hx,1.52,3.75),O=V(-.47,1.52,3.84),M=V(-.47,1.15,3.84),PH=V(-.6,1.12,3.75),SL=V(0,1.17,3.05);
  const path=(t,k)=>{for(let i=0;i<k.length-1;i++){const[a,pa]=k[i],[b,pb]=k[i+1];if(t<=b){const f=Math.max(0,(t-a)/(b-a)),e=f*f*(3-2*f);return pa.clone().lerp(pb,e)}}return k[k.length-1][1].clone()};
- if(D.anim){const t=(now-D.anim.t0)/1000;D.stp.position.copy(path(t,[[0,H],[.16,U],[.38,O],[.45,M],[.57,O],[.79,U],[.91,H]]));
+ if(D.anim){const t=(now-D.anim.t0)/1000-.1,st=D.stps[D.anim.admit],hd=st.userData.hand;st.position.copy(path(t,[[0,H],[.16,U],[.38,O],[.45,M],[.57,O],[.79,U],[.91,H]]));
+  const tl=Math.sin(Math.min(1,Math.max(0,(t-.02)/.36))*Math.PI)*.2-Math.sin(Math.min(1,Math.max(0,(t-.57)/.34))*Math.PI)*.15;st.rotation.z=D.anim.admit?tl:tl*1.2;st.rotation.x=Math.abs(tl)*.5;
+  const hk=t<0?Math.min(1,(t+.1)/.1):t<.91?1:Math.max(0,1-(t-.91)/.14);hd.visible=hk>0&&t<1.05;hd.position.set(0,-.15*(1-hk),.55*(1-hk));
   if(t>=.45&&!D.mark.visible){D.mark.material.color.set(D.anim.admit?0x3fa34d:0xc0392b);D.mark.visible=true}
-  if(t>=.75)D.pap.position.copy(path(t,[[.75,PH],[1.15,SL]]));if(t>=1.15){D.pap.visible=false;D.anim=null}}
+  if(t>=.75)D.pap.position.copy(path(t,[[.75,PH],[1.15,SL]]));if(t>=1.15){D.pap.visible=false;hd.visible=false;st.rotation.set(0,0,0);D.anim=null}}
  else if(D.inAt){const t=(now-D.inAt)/1000;D.pap.position.copy(path(t,[[0,SL],[.45,PH]]));if(t>.45)D.inAt=0}}
 function frame(now){
  deskAnim(now);
