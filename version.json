@@ -14,9 +14,36 @@
       ]
     },
     "android": {
-      "version": "3.0.0",
+      "version": "3.0.1",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.0.1",
+          "notes": [
+            "Travellers face where they walk: admitted ones look at the gate, turned-away ones walk back up the tunnel",
+            "Town: the street lamps light up, the Residents' row sign stands on the roof, and the observatory is locked again, with a new brass telescope on its dome",
+            "Better click areas for runners and the booth cat; people and the midwinter tree in town are solid",
+            "Fix: talking to someone next to a chair no longer sits you down"
+          ],
+          "notes2": [
+            {
+              "b": "Travellers face where they walk:",
+              "t": "admitted ones look at the gate, turned-away ones walk back up the tunnel"
+            },
+            {
+              "b": "Town:",
+              "t": "the street lamps light up, the Residents' row sign stands on the roof, and the observatory is locked again, with a new brass telescope on its dome"
+            },
+            {
+              "b": "Better click areas",
+              "t": "for runners and the booth cat; people and the midwinter tree in town are solid"
+            },
+            {
+              "b": "Fix:",
+              "t": "talking to someone next to a chair no longer sits you down"
+            }
+          ]
+        },
         {
           "version": "3.0.0",
           "notes": [
@@ -131,9 +158,41 @@
       ]
     },
     "native": {
-      "version": "3.0.0",
+      "version": "3.0.1",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.0.1",
+          "notes": [
+            "A bigger view of the tunnel in full screen and maximised windows, with a narrower desk column",
+            "Travellers face where they walk: admitted ones look at the gate, turned-away ones walk back up the tunnel",
+            "Town: the street lamps light up, the Residents' row sign stands on the roof, and the observatory is locked again, with a new brass telescope on its dome",
+            "Better click areas for runners and the booth cat; people and the midwinter tree in town are solid",
+            "Fixes: the Deepgate icon in the Windows taskbar, Esc after changing a key, and talking to someone next to a chair"
+          ],
+          "notes2": [
+            {
+              "b": "A bigger view of the tunnel",
+              "t": "in full screen and maximised windows, with a narrower desk column"
+            },
+            {
+              "b": "Travellers face where they walk:",
+              "t": "admitted ones look at the gate, turned-away ones walk back up the tunnel"
+            },
+            {
+              "b": "Town:",
+              "t": "the street lamps light up, the Residents' row sign stands on the roof, and the observatory is locked again, with a new brass telescope on its dome"
+            },
+            {
+              "b": "Better click areas",
+              "t": "for runners and the booth cat; people and the midwinter tree in town are solid"
+            },
+            {
+              "b": "Fixes:",
+              "t": "the Deepgate icon in the Windows taskbar, Esc after changing a key, and talking to someone next to a chair"
+            }
+          ]
+        },
         {
           "version": "3.0.0",
           "notes": [
