@@ -1294,6 +1294,8 @@ const S=(()=>{
   vol(){if(master)master.gain.setTargetAtTime(on?SET.vol/100:0,ac.currentTime,.05)},
   voice(who,text,mimic){if(!ac)return;const base=130+h(who)%170,n=Math.min(14,Math.max(3,text.length/5|0));for(let i=0;i<n;i++){const f=base*(1+((h(who+text[i]+i)%5)-2)*.07);if(mimic)tone(f*.6,.1,'sine',.1,f*.3,i*.08);else tone(f,.06,'square',.03,null,i*.07)}},
   step(v){noise(.06,'lowpass',380,.28*v)},
+  drip(){tone(1700,.35,'sine',.05,350)},
+  pick(){const n=2+Math.floor(Math.random()*3),p=.85+Math.random()*.35;for(let i=0;i<n;i++){const d=i*(.55+Math.random()*.2);noise(.03,'highpass',3000,.05,d);tone(2300*p,.25,'sine',.025,null,d);tone(3450*p,.18,'sine',.015,null,d)}},
   paper(){for(let i=0;i<3;i++)noise(.09,'highpass',2500+i*600,.06,i*.05)},
   stamp(admit){noise(.08,'lowpass',500,.5);tone(90,.18,'sine',.5,45);if(!admit){noise(.08,'lowpass',500,.45,.16);tone(80,.18,'sine',.45,40,.16)}},
   coin(){tone(1320,.12,'square',.05);tone(1760,.25,'square',.05,null,.08)},
@@ -1642,6 +1644,7 @@ function deskAnim(now){if(!W3||!W3.desk)return;const D=W3.desk,V=(x,y,z)=>new TH
  else if(D.inAt){const t=(now-D.inAt)/1000;D.pap.position.copy(path(t,[[0,SL],[.45,PH]]));if(t>.45)D.inAt=0}}
 function frame(now){
  deskAnim(now);
+ if(phase==='shift'&&!townOn&&!document.hidden){if(!W3.ambAt)W3.ambAt=now+6000;if(now>W3.ambAt){W3.ambAt=now+5000+Math.random()*9000;try{Math.random()<.65?S.drip():S.pick()}catch{}}}
  if(W3&&W3.bats){const B=W3.bats,dts=Math.min(.05,(now-(B.last||now))/1000);B.last=now;B.wait-=dts;if(B.wait<=0){B.wait=14+Math.random()*20;const x0=-1.5+Math.random()*3;B.list.forEach((b,i)=>{b.t=-i*.35;b.x=x0-.6+Math.random()*1.2;b.y=3.4+Math.random()*1})}
   for(const b of B.list){if(b.t<-50)continue;b.t+=dts;if(b.t<0)continue;const z=-40+b.t*9;if(z>2){b.g.visible=false;b.t=-99;continue}const k=now/1000*16+b.ph;b.g.visible=true;b.g.position.set(b.x+Math.sin(b.t*2.3+b.ph)*.6,b.y+Math.sin(b.t*3.1)*.25,z);b.ws[0].rotation.z=Math.sin(k)*.9;b.ws[1].rotation.z=-Math.sin(k)*.9}}
  if(W3&&W3.decor){const D=W3.decor,up=(typeof G!=='undefined'&&G&&G.up)||{};for(const k in D.dc)D.dc[k].visible=!!up[k];if(up.cat){D.tail.rotation.y=Math.sin(now/1000*1.3)*.5+Math.sin(now/1000*.37)*.2;D.cb.scale.y=1+Math.sin(now/1000*2.2)*.04}if(up.fern)D.leaves.forEach((l,i)=>l.rotation.z=Math.sin(now/1000*.8+i)*.06)}
