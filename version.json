@@ -14,9 +14,36 @@
       ]
     },
     "android": {
-      "version": "3.2.0",
+      "version": "3.3.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.3.0",
+          "notes": [
+            "A kitchen at home: cook dinner for less",
+            "Furnish your home: eight things to buy, from an armchair to a tank with cave fish",
+            "Updates install themselves from this version on",
+            "A new achievement"
+          ],
+          "notes2": [
+            {
+              "b": "A kitchen at home:",
+              "t": "cook dinner for less"
+            },
+            {
+              "b": "Furnish your home:",
+              "t": "eight things to buy, from an armchair to a tank with cave fish"
+            },
+            {
+              "b": "Updates install themselves",
+              "t": "from this version on"
+            },
+            {
+              "b": "A new achievement",
+              "t": ""
+            }
+          ]
+        },
         {
           "version": "3.2.0",
           "notes": [
@@ -224,12 +251,46 @@
             "The game now tells you when a new version is out, with a list of what changed."
           ]
         }
-      ]
+      ],
+      "files": {
+        "android": {
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate.apk",
+          "sha256": "328911af3424b3639c5b6c7d2bfc381a20362d5da52a08d297c7f510d8c92508",
+          "size": 48462574
+        }
+      }
     },
     "native": {
-      "version": "3.2.0",
+      "version": "3.3.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.3.0",
+          "notes": [
+            "A kitchen at home: cook dinner for less",
+            "Furnish your home: eight things to buy, from an armchair to a tank with cave fish",
+            "Updates install themselves from this version on",
+            "A new achievement"
+          ],
+          "notes2": [
+            {
+              "b": "A kitchen at home:",
+              "t": "cook dinner for less"
+            },
+            {
+              "b": "Furnish your home:",
+              "t": "eight things to buy, from an armchair to a tank with cave fish"
+            },
+            {
+              "b": "Updates install themselves",
+              "t": "from this version on"
+            },
+            {
+              "b": "A new achievement",
+              "t": ""
+            }
+          ]
+        },
         {
           "version": "3.2.0",
           "notes": [
@@ -463,7 +524,24 @@
             "Tutorial, key remapping and save slots."
           ]
         }
-      ]
+      ],
+      "files": {
+        "windows": {
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate-Windows.zip",
+          "sha256": "1dfab06d74d03261c4bc26287f9695ca8375af2513ee1e1b74a944e190ced185",
+          "size": 24196285
+        },
+        "linux": {
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate-Linux.zip",
+          "sha256": "1422eb9af26966f731470d52e28c42899661404663fc3da60891bbb990f1e5b1",
+          "size": 27161098
+        },
+        "mac": {
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate-Mac.zip",
+          "sha256": "d865188e06c41ed38821485c74a5d5880167efecb0223e1bbbec0061fb7494d7",
+          "size": 55172459
+        }
+      }
     },
     "desktop-mac": {
       "version": "1.11.0",
