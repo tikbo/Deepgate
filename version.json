@@ -14,9 +14,51 @@
       ]
     },
     "android": {
-      "version": "3.1.0",
+      "version": "3.2.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.2.0",
+          "notes": [
+            "Speech bubbles that grow with the words; text speed in Settings",
+            "Talk to everybody in town and choose what to ask",
+            "The whole town redone, inside and out; the booth and the tunnel too",
+            "New in town: darts, a wishing well, a notice board, cats to pet, a telescope",
+            "New music for the tunnel, the town and the tavern",
+            "Numbers you can read: the 2 and the 5 no longer look like an 8",
+            "Four new achievements"
+          ],
+          "notes2": [
+            {
+              "b": "Speech bubbles",
+              "t": "that grow with the words; text speed in Settings"
+            },
+            {
+              "b": "Talk to everybody",
+              "t": "in town and choose what to ask"
+            },
+            {
+              "b": "The whole town redone,",
+              "t": "inside and out; the booth and the tunnel too"
+            },
+            {
+              "b": "New in town:",
+              "t": "darts, a wishing well, a notice board, cats to pet, a telescope"
+            },
+            {
+              "b": "New music",
+              "t": "for the tunnel, the town and the tavern"
+            },
+            {
+              "b": "Numbers you can read:",
+              "t": "the 2 and the 5 no longer look like an 8"
+            },
+            {
+              "b": "Four new achievements",
+              "t": ""
+            }
+          ]
+        },
         {
           "version": "3.1.0",
           "notes": [
@@ -185,9 +227,56 @@
       ]
     },
     "native": {
-      "version": "3.1.0",
+      "version": "3.2.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.2.0",
+          "notes": [
+            "Speech bubbles that grow with the words; text speed in Settings",
+            "Talk to everybody in town and choose what to ask",
+            "The whole town redone, inside and out; the booth and the tunnel too",
+            "New in town: darts, a wishing well, a notice board, cats to pet, a telescope",
+            "New music for the tunnel, the town and the tavern",
+            "Numbers you can read: the 2 and the 5 no longer look like an 8",
+            "Four new achievements",
+            "Fix: computers with a touchscreen are no longer treated as a phone"
+          ],
+          "notes2": [
+            {
+              "b": "Speech bubbles",
+              "t": "that grow with the words; text speed in Settings"
+            },
+            {
+              "b": "Talk to everybody",
+              "t": "in town and choose what to ask"
+            },
+            {
+              "b": "The whole town redone,",
+              "t": "inside and out; the booth and the tunnel too"
+            },
+            {
+              "b": "New in town:",
+              "t": "darts, a wishing well, a notice board, cats to pet, a telescope"
+            },
+            {
+              "b": "New music",
+              "t": "for the tunnel, the town and the tavern"
+            },
+            {
+              "b": "Numbers you can read:",
+              "t": "the 2 and the 5 no longer look like an 8"
+            },
+            {
+              "b": "Four new achievements",
+              "t": ""
+            },
+            {
+              "b": "Fix:",
+              "t": "computers with a touchscreen are no longer treated as a phone"
+            }
+          ]
+        },
         {
           "version": "3.1.0",
           "notes": [
