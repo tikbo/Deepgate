@@ -1,6 +1,6 @@
 {
- "name": "Deepgate",
- "short_name": "Deepgate",
+ "name": "Wickgate",
+ "short_name": "Wickgate",
  "description": "A checkpoint at the bottom of the world. Made by Tikbo.",
  "start_url": "./",
  "scope": "./",

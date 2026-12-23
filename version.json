@@ -14,9 +14,61 @@
       ]
     },
     "android": {
-      "version": "3.3.0",
+      "version": "3.4.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.0",
+          "notes": [
+            "A new name: Deepgate is now called Wickgate",
+            "Same game, and your saves, settings and achievements stay",
+            "In town: the great gate, the old lamp that gave it its name, and a lake to fish and skip stones",
+            "At the gate: the tunnel is a real mine now, and wanted posters from day 15 on",
+            "Your career: ranks, badges, letters, and your file in the Warden's office",
+            "Question them: ask travellers about the mistakes you find",
+            "Weather underground: mist, glowing spores and a dripping ceiling",
+            "Endless mode: keep going with everything you have after a good ending",
+            "Better looks: stone, brick and wood with depth, and a new street floor"
+          ],
+          "notes2": [
+            {
+              "b": "A new name:",
+              "t": "Deepgate is now called Wickgate"
+            },
+            {
+              "b": "Same game,",
+              "t": "and your saves, settings and achievements stay"
+            },
+            {
+              "b": "In town:",
+              "t": "the great gate, the old lamp that gave it its name, and a lake to fish and skip stones"
+            },
+            {
+              "b": "At the gate:",
+              "t": "the tunnel is a real mine now, and wanted posters from day 15 on"
+            },
+            {
+              "b": "Your career:",
+              "t": "ranks, badges, letters, and your file in the Warden's office"
+            },
+            {
+              "b": "Question them:",
+              "t": "ask travellers about the mistakes you find"
+            },
+            {
+              "b": "Weather underground:",
+              "t": "mist, glowing spores and a dripping ceiling"
+            },
+            {
+              "b": "Endless mode:",
+              "t": "keep going with everything you have after a good ending"
+            },
+            {
+              "b": "Better looks:",
+              "t": "stone, brick and wood with depth, and a new street floor"
+            }
+          ]
+        },
         {
           "version": "3.3.0",
           "notes": [
@@ -254,16 +306,68 @@
       ],
       "files": {
         "android": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate.apk",
-          "sha256": "328911af3424b3639c5b6c7d2bfc381a20362d5da52a08d297c7f510d8c92508",
-          "size": 48462574
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.0/Deepgate.apk",
+          "sha256": "c1468b7c644a533e0bc5a7180ce49575b3f2ec388ddbdfa94cb1d062ceeb2b6b",
+          "size": 62763491
         }
       }
     },
     "native": {
-      "version": "3.3.0",
+      "version": "3.4.0",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.0",
+          "notes": [
+            "A new name: Deepgate is now called Wickgate",
+            "Same game, and your saves, settings and achievements stay",
+            "In town: the great gate, the old lamp that gave it its name, and a lake to fish and skip stones",
+            "At the gate: the tunnel is a real mine now, and wanted posters from day 15 on",
+            "Your career: ranks, badges, letters, and your file in the Warden's office",
+            "Question them: ask travellers about the mistakes you find",
+            "Weather underground: mist, glowing spores and a dripping ceiling",
+            "Endless mode: keep going with everything you have after a good ending",
+            "Better looks: stone, brick and wood with depth, and a new street floor"
+          ],
+          "notes2": [
+            {
+              "b": "A new name:",
+              "t": "Deepgate is now called Wickgate"
+            },
+            {
+              "b": "Same game,",
+              "t": "and your saves, settings and achievements stay"
+            },
+            {
+              "b": "In town:",
+              "t": "the great gate, the old lamp that gave it its name, and a lake to fish and skip stones"
+            },
+            {
+              "b": "At the gate:",
+              "t": "the tunnel is a real mine now, and wanted posters from day 15 on"
+            },
+            {
+              "b": "Your career:",
+              "t": "ranks, badges, letters, and your file in the Warden's office"
+            },
+            {
+              "b": "Question them:",
+              "t": "ask travellers about the mistakes you find"
+            },
+            {
+              "b": "Weather underground:",
+              "t": "mist, glowing spores and a dripping ceiling"
+            },
+            {
+              "b": "Endless mode:",
+              "t": "keep going with everything you have after a good ending"
+            },
+            {
+              "b": "Better looks:",
+              "t": "stone, brick and wood with depth, and a new street floor"
+            }
+          ]
+        },
         {
           "version": "3.3.0",
           "notes": [
@@ -527,19 +631,14 @@
       ],
       "files": {
         "windows": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate-Windows.zip",
-          "sha256": "1dfab06d74d03261c4bc26287f9695ca8375af2513ee1e1b74a944e190ced185",
-          "size": 24196285
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.0/Deepgate-Windows.zip",
+          "sha256": "d692630bc2e8c481922507915e2604894e4c9b55297bb1dfad9fea27b460576f",
+          "size": 38549221
         },
         "linux": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate-Linux.zip",
-          "sha256": "1422eb9af26966f731470d52e28c42899661404663fc3da60891bbb990f1e5b1",
-          "size": 27161098
-        },
-        "mac": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.3.0/Deepgate-Mac.zip",
-          "sha256": "d865188e06c41ed38821485c74a5d5880167efecb0223e1bbbec0061fb7494d7",
-          "size": 55172459
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.0/Deepgate-Linux.zip",
+          "sha256": "a0b0fb673aabd3d977042a0de4475006886bd21a6aeb4e769883d019579c3cfb",
+          "size": 41429774
         }
       }
     },
