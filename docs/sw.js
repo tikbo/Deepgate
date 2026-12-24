@@ -1,5 +1,5 @@
 // Keeps Wickgate playable offline. A new build changes CACHE, so phones pick up the update.
-const CACHE = 'deepgate-a3c0e8a77b';
+const CACHE = 'deepgate-270731b3c3';
 const FILES = ["./", "index.html", "manifest.webmanifest", "vendor/fonts.css", "vendor/pixelify-sans-latin-400-normal.woff2", "vendor/pixelify-sans-latin-600-normal.woff2", "vendor/pixelify-sans-latin-ext-400-normal.woff2", "vendor/pixelify-sans-latin-ext-600-normal.woff2", "vendor/three.min.js", "vendor/vt323-latin-400-normal.woff2", "vendor/vt323-latin-ext-400-normal.woff2", "icons/apple-touch-icon.png", "icons/icon192.png", "icons/icon512.png"];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));

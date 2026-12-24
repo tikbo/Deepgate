@@ -14,9 +14,56 @@
       ]
     },
     "android": {
-      "version": "3.4.1",
+      "version": "3.4.2",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.2",
+          "notes": [
+            "At the gate: count the load of the mine cart, and send it back if the list is wrong",
+            "Cave-in: a dice game against Gus at the bar",
+            "Photo mode: take pictures in the booth and in town",
+            "In the booth: drink your tea, pet the cat, water the fern",
+            "People: more to say, and wish lanterns over the lake around New Year",
+            "In town: nicer rooms, a better view and a much shorter wait",
+            "Settings: bigger text, turning speed, no shaking picture, more time for quick events",
+            "On a phone: runs smoother, a tutorial that works, and two-finger zoom at the telescope"
+          ],
+          "notes2": [
+            {
+              "b": "At the gate:",
+              "t": "count the load of the mine cart, and send it back if the list is wrong"
+            },
+            {
+              "b": "Cave-in:",
+              "t": "a dice game against Gus at the bar"
+            },
+            {
+              "b": "Photo mode:",
+              "t": "take pictures in the booth and in town"
+            },
+            {
+              "b": "In the booth:",
+              "t": "drink your tea, pet the cat, water the fern"
+            },
+            {
+              "b": "People:",
+              "t": "more to say, and wish lanterns over the lake around New Year"
+            },
+            {
+              "b": "In town:",
+              "t": "nicer rooms, a better view and a much shorter wait"
+            },
+            {
+              "b": "Settings:",
+              "t": "bigger text, turning speed, no shaking picture, more time for quick events"
+            },
+            {
+              "b": "On a phone:",
+              "t": "runs smoother, a tutorial that works, and two-finger zoom at the telescope"
+            }
+          ]
+        },
         {
           "version": "3.4.1",
           "notes": [
@@ -353,16 +400,63 @@
       ],
       "files": {
         "android": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate.apk",
-          "sha256": "d707f9ef5dd0b0c9549d91e710065823fc6d76f208b3e056bc1830cc9c4d6642",
-          "size": 65363709
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate.apk",
+          "sha256": "ca63b5547f5da7c50fed1609280ef7a8ebcc0507170d53e87ed08f2ad23e8082",
+          "size": 65544827
         }
       }
     },
     "native": {
-      "version": "3.4.1",
+      "version": "3.4.2",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.2",
+          "notes": [
+            "At the gate: count the load of the mine cart, and send it back if the list is wrong",
+            "Cave-in: a dice game against Gus at the bar",
+            "Photo mode: take pictures in the booth and in town",
+            "In the booth: drink your tea, pet the cat, water the fern",
+            "People: more to say, and wish lanterns over the lake around New Year",
+            "In town: nicer rooms, a better view and a much shorter wait",
+            "Settings: bigger text, turning speed, no shaking picture, more time for quick events",
+            "Menus and controller: the whole gate waits while a menu is open, and you see your own controller's buttons"
+          ],
+          "notes2": [
+            {
+              "b": "At the gate:",
+              "t": "count the load of the mine cart, and send it back if the list is wrong"
+            },
+            {
+              "b": "Cave-in:",
+              "t": "a dice game against Gus at the bar"
+            },
+            {
+              "b": "Photo mode:",
+              "t": "take pictures in the booth and in town"
+            },
+            {
+              "b": "In the booth:",
+              "t": "drink your tea, pet the cat, water the fern"
+            },
+            {
+              "b": "People:",
+              "t": "more to say, and wish lanterns over the lake around New Year"
+            },
+            {
+              "b": "In town:",
+              "t": "nicer rooms, a better view and a much shorter wait"
+            },
+            {
+              "b": "Settings:",
+              "t": "bigger text, turning speed, no shaking picture, more time for quick events"
+            },
+            {
+              "b": "Menus and controller:",
+              "t": "the whole gate waits while a menu is open, and you see your own controller's buttons"
+            }
+          ]
+        },
         {
           "version": "3.4.1",
           "notes": [
@@ -720,19 +814,19 @@
       ],
       "files": {
         "windows": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate-Windows.zip",
-          "sha256": "99ed40357c916b92611ede16c0d9579fa408c19ec2e1a0038fd60f45dca3cf80",
-          "size": 41016528
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate-Windows.zip",
+          "sha256": "f6e3fc516b9fe4bfa15ecbdb0d860a0804413c73188e3a8a2d9537bfda0b988b",
+          "size": 41182861
         },
         "linux": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate-Linux.zip",
-          "sha256": "b7debb6ad8647794f76feec985941dab1eaaedaf73ba27fb90727421e2d54f9d",
-          "size": 44016661
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate-Linux.zip",
+          "sha256": "9d006217913ed55c994aea968d1e5154cd3ccc0eaa17534ed1e391172ee731dd",
+          "size": 44196549
         },
         "mac": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate-Mac.zip",
-          "sha256": "398d5fcec1f9a241dacb59fd951c643c404685fedc8d63bc4537f9a710d446b0",
-          "size": 72027751
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate-Mac.zip",
+          "sha256": "18e38c0092201b82dbf7bc872e4213d03c6cee2e1e103af303a74c0c9116fcaa",
+          "size": 72208046
         }
       }
     },
