@@ -14,9 +14,56 @@
       ]
     },
     "android": {
-      "version": "3.4.0",
+      "version": "3.4.1",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.1",
+          "notes": [
+            "Day and night: the town follows the clock in your booth, and you wake up in your own bed",
+            "Shopping: the clerk hands it to you, buy several at once, try on clothes, and a furniture store",
+            "Inventory: see what you carry",
+            "People: longer conversations, and a fiddler with a song for every amount",
+            "In town: live windows, real mirrors, four floors in the observatory, more seasons",
+            "At the gate: a larger view, and questions for children who travel along",
+            "Controls: change every key and button, and Esc goes back",
+            "On Android: a connected keyboard and mouse work too"
+          ],
+          "notes2": [
+            {
+              "b": "Day and night:",
+              "t": "the town follows the clock in your booth, and you wake up in your own bed"
+            },
+            {
+              "b": "Shopping:",
+              "t": "the clerk hands it to you, buy several at once, try on clothes, and a furniture store"
+            },
+            {
+              "b": "Inventory:",
+              "t": "see what you carry"
+            },
+            {
+              "b": "People:",
+              "t": "longer conversations, and a fiddler with a song for every amount"
+            },
+            {
+              "b": "In town:",
+              "t": "live windows, real mirrors, four floors in the observatory, more seasons"
+            },
+            {
+              "b": "At the gate:",
+              "t": "a larger view, and questions for children who travel along"
+            },
+            {
+              "b": "Controls:",
+              "t": "change every key and button, and Esc goes back"
+            },
+            {
+              "b": "On Android:",
+              "t": "a connected keyboard and mouse work too"
+            }
+          ]
+        },
         {
           "version": "3.4.0",
           "notes": [
@@ -306,16 +353,58 @@
       ],
       "files": {
         "android": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.0/Deepgate.apk",
-          "sha256": "c1468b7c644a533e0bc5a7180ce49575b3f2ec388ddbdfa94cb1d062ceeb2b6b",
-          "size": 62763491
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate.apk",
+          "sha256": "d707f9ef5dd0b0c9549d91e710065823fc6d76f208b3e056bc1830cc9c4d6642",
+          "size": 65363709
         }
       }
     },
     "native": {
-      "version": "3.4.0",
+      "version": "3.4.1",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.1",
+          "notes": [
+            "Day and night: the town follows the clock in your booth, and you wake up in your own bed",
+            "Shopping: the clerk hands it to you, buy several at once, try on clothes, and a furniture store",
+            "Inventory: see what you carry",
+            "People: longer conversations, and a fiddler with a song for every amount",
+            "In town: live windows, real mirrors, four floors in the observatory, more seasons",
+            "At the gate: a larger view, and questions for children who travel along",
+            "Controls: change every key and button, and Esc goes back"
+          ],
+          "notes2": [
+            {
+              "b": "Day and night:",
+              "t": "the town follows the clock in your booth, and you wake up in your own bed"
+            },
+            {
+              "b": "Shopping:",
+              "t": "the clerk hands it to you, buy several at once, try on clothes, and a furniture store"
+            },
+            {
+              "b": "Inventory:",
+              "t": "see what you carry"
+            },
+            {
+              "b": "People:",
+              "t": "longer conversations, and a fiddler with a song for every amount"
+            },
+            {
+              "b": "In town:",
+              "t": "live windows, real mirrors, four floors in the observatory, more seasons"
+            },
+            {
+              "b": "At the gate:",
+              "t": "a larger view, and questions for children who travel along"
+            },
+            {
+              "b": "Controls:",
+              "t": "change every key and button, and Esc goes back"
+            }
+          ]
+        },
         {
           "version": "3.4.0",
           "notes": [
@@ -631,14 +720,19 @@
       ],
       "files": {
         "windows": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.0/Deepgate-Windows.zip",
-          "sha256": "d692630bc2e8c481922507915e2604894e4c9b55297bb1dfad9fea27b460576f",
-          "size": 38549221
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate-Windows.zip",
+          "sha256": "99ed40357c916b92611ede16c0d9579fa408c19ec2e1a0038fd60f45dca3cf80",
+          "size": 41016528
         },
         "linux": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.0/Deepgate-Linux.zip",
-          "sha256": "a0b0fb673aabd3d977042a0de4475006886bd21a6aeb4e769883d019579c3cfb",
-          "size": 41429774
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate-Linux.zip",
+          "sha256": "b7debb6ad8647794f76feec985941dab1eaaedaf73ba27fb90727421e2d54f9d",
+          "size": 44016661
+        },
+        "mac": {
+          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.1/Deepgate-Mac.zip",
+          "sha256": "398d5fcec1f9a241dacb59fd951c643c404685fedc8d63bc4537f9a710d446b0",
+          "size": 72027751
         }
       }
     },
