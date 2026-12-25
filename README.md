@@ -14,15 +14,15 @@ On an iPhone or iPad: open the link in Safari, tap the Share button, then **Add 
 
 The games are on the [Releases page](https://github.com/tikbo/Deepgate/releases/latest). For your computer:
 
-- **Windows**: `Deepgate-Windows.zip` (unzip it and run `Deepgate-Setup.exe`)
-- **Mac** (Apple silicon and Intel): `Deepgate-Mac.zip`
-- **Linux**: `Deepgate-Linux.zip`
+- **Windows**: `Wickgate-Windows.zip` (unzip it and run `Deepgate-Setup.exe`; after installing, the downloaded files are removed by themselves)
+- **Mac** (Apple silicon and Intel): `Wickgate-Mac.zip`
+- **Linux**: `Wickgate-Linux.zip`
 
 And the phone version:
 
-- **Android** (7.0 and newer): `Deepgate.apk`
+- **Android** (7.0 and newer): `Wickgate.apk`
 
-The files keep their old name, because installed games look for it when they update. `README.txt` explains how to install each one.
+`README.txt` explains how to install each one.
 
 ## Updates
 
@@ -32,4 +32,4 @@ To announce a new version, raise the `version` of that edition in `version.json`
 
 ## Thanks
 
-Special thanks to Spacelorian, Bandit®Pepega and Lolfunking for their creative input and for testing the game.
+Special thanks to Spacelorian, Bandit®Pepega, Lolfunking and Samir for their creative input and for testing the game.

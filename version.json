@@ -7,16 +7,573 @@
         {
           "version": "2.4.0",
           "notes": [
-            "This version of Deepgate is no longer updated. Please download the new Deepgate for your computer (Deepgate-Windows.zip, Deepgate-Mac.zip or Deepgate-Linux.zip): it has everything this one has, plus a walkable 3D town, Samir, Azerbaijani and cloud saves.",
+            "This version of Deepgate is no longer updated. Please download the new Deepgate for your computer (Wickgate-Windows.zip, Wickgate-Mac.zip or Wickgate-Linux.zip): it has everything this one has, plus a walkable 3D town, Samir, Azerbaijani and cloud saves.",
             "The new version installs separately. Once it is installed, you can remove this one."
           ]
         }
       ]
     },
     "android": {
-      "version": "3.4.2",
+      "version": "3.4.3",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.3",
+          "notes": [
+            "New game: choose how hard it is, up to Merciless",
+            "Endless mode: harder every few days, with decrees and gifts from the town",
+            "Shift of the day: one shift, the same for everybody, with a record",
+            "Rush hour: two minutes on the clock, and every right decision adds seconds",
+            "New tricks: forged correction slips, and lanterns from the wrong town",
+            "New at the gate: riddles, a pickpocket, fake coins and more",
+            "In town: a rowing boat, more furniture, an upstairs for your home and music for every feast",
+            "How you look: man or woman, your skin colour, a hairdresser and 96 new clothes"
+          ],
+          "notes2": [
+            {
+              "b": "New game:",
+              "t": "choose how hard it is, up to Merciless"
+            },
+            {
+              "b": "Endless mode:",
+              "t": "harder every few days, with decrees and gifts from the town"
+            },
+            {
+              "b": "Shift of the day:",
+              "t": "one shift, the same for everybody, with a record"
+            },
+            {
+              "b": "Rush hour:",
+              "t": "two minutes on the clock, and every right decision adds seconds"
+            },
+            {
+              "b": "New tricks:",
+              "t": "forged correction slips, and lanterns from the wrong town"
+            },
+            {
+              "b": "New at the gate:",
+              "t": "riddles, a pickpocket, fake coins and more"
+            },
+            {
+              "b": "In town:",
+              "t": "a rowing boat, more furniture, an upstairs for your home and music for every feast"
+            },
+            {
+              "b": "How you look:",
+              "t": "man or woman, your skin colour, a hairdresser and 96 new clothes"
+            }
+          ],
+          "notes2_zh": [
+            {
+              "b": "新游戏：",
+              "t": "选择难度，最高到“无情”"
+            },
+            {
+              "b": "无尽模式：",
+              "t": "每隔几天更难，有政令，也有镇上的礼物"
+            },
+            {
+              "b": "每日一班：",
+              "t": "所有人都一样的一班，还有纪录"
+            },
+            {
+              "b": "高峰时段：",
+              "t": "两分钟倒计时，每个正确的决定都会加秒"
+            },
+            {
+              "b": "新花招：",
+              "t": "伪造的更正单，还有来自错误城镇的灯笼"
+            },
+            {
+              "b": "门口新鲜事：",
+              "t": "谜语、扒手、假硬币等等"
+            },
+            {
+              "b": "镇上：",
+              "t": "一条划艇、更多家具、你家的二楼，还有每个节日的专属音乐"
+            },
+            {
+              "b": "你的外貌：",
+              "t": "男性或女性、肤色、一家理发店，还有96件新衣服"
+            }
+          ],
+          "notes2_hi": [
+            {
+              "b": "नया खेल:",
+              "t": "चुनिए कि कितना कठिन हो, बेरहम तक"
+            },
+            {
+              "b": "अनंत मोड:",
+              "t": "हर कुछ दिन में और कठिन, फ़रमानों और शहर के तोहफ़ों के साथ"
+            },
+            {
+              "b": "आज की पाली:",
+              "t": "एक पाली, सबके लिए एक जैसी, रिकॉर्ड के साथ"
+            },
+            {
+              "b": "भीड़ का समय:",
+              "t": "घड़ी पर दो मिनट, और हर सही फ़ैसला सेकंड जोड़ता है"
+            },
+            {
+              "b": "नई चालें:",
+              "t": "जाली सुधार पर्चियाँ, और ग़लत शहर की लालटेनें"
+            },
+            {
+              "b": "दरवाज़े पर नया:",
+              "t": "पहेलियाँ, एक जेबकतरा, नक़ली सिक्के और बहुत कुछ"
+            },
+            {
+              "b": "शहर में:",
+              "t": "चप्पू वाली नाव, और फ़र्नीचर, आपके घर की ऊपरी मंज़िल, और हर त्योहार का अपना संगीत"
+            },
+            {
+              "b": "आपका रूप:",
+              "t": "पुरुष या महिला, त्वचा का रंग, नाई की दुकान और 96 नए कपड़े"
+            }
+          ],
+          "notes2_es": [
+            {
+              "b": "Partida nueva:",
+              "t": "elige lo difícil que es, hasta Despiadado"
+            },
+            {
+              "b": "Modo infinito:",
+              "t": "más difícil cada pocos días, con decretos y regalos del pueblo"
+            },
+            {
+              "b": "Turno del día:",
+              "t": "un turno, el mismo para todos, con un récord"
+            },
+            {
+              "b": "Hora punta:",
+              "t": "dos minutos en el reloj, y cada decisión correcta suma segundos"
+            },
+            {
+              "b": "Trucos nuevos:",
+              "t": "hojas de corrección falsificadas y faroles del pueblo equivocado"
+            },
+            {
+              "b": "Novedades en la puerta:",
+              "t": "acertijos, un carterista, monedas falsas y más"
+            },
+            {
+              "b": "En el pueblo:",
+              "t": "una barca de remos, más muebles, un piso de arriba para tu casa y música para cada fiesta"
+            },
+            {
+              "b": "Tu aspecto:",
+              "t": "hombre o mujer, el color de tu piel, una peluquería y 96 prendas nuevas"
+            }
+          ],
+          "notes2_fr": [
+            {
+              "b": "Nouvelle partie :",
+              "t": "choisissez la difficulté, jusqu'à Impitoyable"
+            },
+            {
+              "b": "Mode sans fin :",
+              "t": "plus dur tous les quelques jours, avec des décrets et des cadeaux de la ville"
+            },
+            {
+              "b": "Service du jour :",
+              "t": "un seul service, le même pour tout le monde, avec un record"
+            },
+            {
+              "b": "Heure de pointe :",
+              "t": "deux minutes au compteur, et chaque bonne décision ajoute des secondes"
+            },
+            {
+              "b": "Nouvelles ruses :",
+              "t": "de faux rectificatifs et des lanternes de la mauvaise ville"
+            },
+            {
+              "b": "Du nouveau à la porte :",
+              "t": "des énigmes, un pickpocket, de fausses pièces et plus encore"
+            },
+            {
+              "b": "En ville :",
+              "t": "une barque, plus de meubles, un étage pour votre maison et une musique pour chaque fête"
+            },
+            {
+              "b": "Votre apparence :",
+              "t": "homme ou femme, la couleur de votre peau, un coiffeur et 96 nouveaux vêtements"
+            }
+          ],
+          "notes2_ar": [
+            {
+              "b": "لعبة جديدة:",
+              "t": "اختر مدى الصعوبة، حتى «بلا رحمة»"
+            },
+            {
+              "b": "الوضع اللانهائي:",
+              "t": "أصعب كل بضعة أيام، مع مراسيم وهدايا من البلدة"
+            },
+            {
+              "b": "مناوبة اليوم:",
+              "t": "مناوبة واحدة، هي نفسها للجميع، مع رقم قياسي"
+            },
+            {
+              "b": "ساعة الذروة:",
+              "t": "دقيقتان على الساعة، وكل قرار صحيح يضيف ثواني"
+            },
+            {
+              "b": "حيل جديدة:",
+              "t": "أوراق تصحيح مزوّرة، وفوانيس من البلدة الخطأ"
+            },
+            {
+              "b": "جديد عند البوابة:",
+              "t": "ألغاز ونشّال وعملات مزيفة والمزيد"
+            },
+            {
+              "b": "في البلدة:",
+              "t": "قارب تجديف، ومزيد من الأثاث، وطابق علوي لبيتك، وموسيقى لكل عيد"
+            },
+            {
+              "b": "مظهرك:",
+              "t": "رجل أو امرأة، ولون بشرتك، وحلاق، و96 قطعة ملابس جديدة"
+            }
+          ],
+          "notes2_bn": [
+            {
+              "b": "নতুন খেলা:",
+              "t": "কতটা কঠিন হবে বেছে নিন, নির্মম পর্যন্ত"
+            },
+            {
+              "b": "অনন্ত মোড:",
+              "t": "কয়েক দিন পরপর আরও কঠিন, সঙ্গে ফরমান আর শহরের উপহার"
+            },
+            {
+              "b": "আজকের পালা:",
+              "t": "একটা পালা, সবার জন্য একই, রেকর্ডসহ"
+            },
+            {
+              "b": "ভিড়ের সময়:",
+              "t": "ঘড়িতে দুই মিনিট, আর প্রতিটি সঠিক সিদ্ধান্তে সেকেন্ড বাড়ে"
+            },
+            {
+              "b": "নতুন কৌশল:",
+              "t": "জাল সংশোধন চিরকুট, আর ভুল শহরের লণ্ঠন"
+            },
+            {
+              "b": "ফটকে নতুন:",
+              "t": "ধাঁধা, এক পকেটমার, নকল মুদ্রা আর আরও অনেক কিছু"
+            },
+            {
+              "b": "শহরে:",
+              "t": "একটা বৈঠার নৌকা, আরও আসবাব, আপনার বাড়ির দোতলা, আর প্রতিটি উৎসবের নিজস্ব সুর"
+            },
+            {
+              "b": "আপনার চেহারা:",
+              "t": "পুরুষ বা মহিলা, ত্বকের রং, একটি নাপিতের দোকান আর ৯৬টি নতুন পোশাক"
+            }
+          ],
+          "notes2_pt": [
+            {
+              "b": "Novo jogo:",
+              "t": "escolha a dificuldade, até Impiedoso"
+            },
+            {
+              "b": "Modo infinito:",
+              "t": "mais difícil a cada poucos dias, com decretos e presentes da cidade"
+            },
+            {
+              "b": "Turno do dia:",
+              "t": "um turno, o mesmo para todos, com um recorde"
+            },
+            {
+              "b": "Hora do rush:",
+              "t": "dois minutos no relógio, e cada decisão certa soma segundos"
+            },
+            {
+              "b": "Truques novos:",
+              "t": "folhas de correção falsificadas e lanternas da cidade errada"
+            },
+            {
+              "b": "Novidades no portão:",
+              "t": "charadas, um batedor de carteiras, moedas falsas e mais"
+            },
+            {
+              "b": "Na cidade:",
+              "t": "um barco a remo, mais móveis, um andar de cima para a sua casa e música para cada festa"
+            },
+            {
+              "b": "Sua aparência:",
+              "t": "homem ou mulher, a cor da sua pele, um cabeleireiro e 96 roupas novas"
+            }
+          ],
+          "notes2_ru": [
+            {
+              "b": "Новая игра:",
+              "t": "выберите сложность, вплоть до «Беспощадной»"
+            },
+            {
+              "b": "Бесконечный режим:",
+              "t": "каждые несколько дней сложнее, с указами и подарками города"
+            },
+            {
+              "b": "Смена дня:",
+              "t": "одна смена, одинаковая для всех, с рекордом"
+            },
+            {
+              "b": "Час пик:",
+              "t": "две минуты на часах, и каждое верное решение добавляет секунды"
+            },
+            {
+              "b": "Новые уловки:",
+              "t": "поддельные листы исправления и фонари не из того города"
+            },
+            {
+              "b": "Новое у ворот:",
+              "t": "загадки, карманник, фальшивые монеты и не только"
+            },
+            {
+              "b": "В городе:",
+              "t": "гребная лодка, больше мебели, второй этаж для вашего дома и музыка к каждому празднику"
+            },
+            {
+              "b": "Ваша внешность:",
+              "t": "мужчина или женщина, цвет кожи, парикмахерская и 96 новых вещей"
+            }
+          ],
+          "notes2_ur": [
+            {
+              "b": "نیا کھیل:",
+              "t": "چنیے کہ کتنا مشکل ہو، بے رحم تک"
+            },
+            {
+              "b": "لامحدود موڈ:",
+              "t": "ہر چند دن بعد مزید مشکل، فرمانوں اور شہر کے تحفوں کے ساتھ"
+            },
+            {
+              "b": "آج کی شفٹ:",
+              "t": "ایک شفٹ، سب کے لیے ایک جیسی، ریکارڈ کے ساتھ"
+            },
+            {
+              "b": "رش کا وقت:",
+              "t": "گھڑی پر دو منٹ، اور ہر درست فیصلہ سیکنڈ بڑھاتا ہے"
+            },
+            {
+              "b": "نئی چالیں:",
+              "t": "جعلی تصحیحی پرچیاں، اور غلط شہر کی لالٹینیں"
+            },
+            {
+              "b": "پھاٹک پر نیا:",
+              "t": "پہیلیاں، ایک جیب کترا، جعلی سکے اور بہت کچھ"
+            },
+            {
+              "b": "شہر میں:",
+              "t": "چپو والی کشتی، مزید فرنیچر، آپ کے گھر کی بالائی منزل، اور ہر تہوار کی اپنی موسیقی"
+            },
+            {
+              "b": "آپ کا حلیہ:",
+              "t": "مرد یا عورت، جلد کا رنگ، ایک حجام اور 96 نئے کپڑے"
+            }
+          ],
+          "notes2_id": [
+            {
+              "b": "Permainan baru:",
+              "t": "pilih seberapa sulit, sampai Tanpa ampun"
+            },
+            {
+              "b": "Mode tanpa akhir:",
+              "t": "makin sulit setiap beberapa hari, dengan maklumat dan hadiah dari kota"
+            },
+            {
+              "b": "Giliran jaga hari ini:",
+              "t": "satu giliran, sama untuk semua orang, dengan rekor"
+            },
+            {
+              "b": "Jam sibuk:",
+              "t": "dua menit di jam, dan setiap keputusan benar menambah detik"
+            },
+            {
+              "b": "Tipuan baru:",
+              "t": "lembar koreksi palsu, dan lentera dari kota yang salah"
+            },
+            {
+              "b": "Baru di gerbang:",
+              "t": "teka-teki, seorang pencopet, koin palsu, dan lainnya"
+            },
+            {
+              "b": "Di kota:",
+              "t": "perahu dayung, lebih banyak perabot, lantai atas untuk rumahmu, dan musik untuk setiap perayaan"
+            },
+            {
+              "b": "Penampilanmu:",
+              "t": "pria atau wanita, warna kulitmu, penata rambut, dan 96 pakaian baru"
+            }
+          ],
+          "notes2_de": [
+            {
+              "b": "Neues Spiel:",
+              "t": "Wähle, wie schwer es ist, bis hin zu Gnadenlos"
+            },
+            {
+              "b": "Endlosmodus:",
+              "t": "alle paar Tage schwerer, mit Erlassen und Geschenken der Stadt"
+            },
+            {
+              "b": "Schicht des Tages:",
+              "t": "eine Schicht, für alle dieselbe, mit Rekord"
+            },
+            {
+              "b": "Stoßzeit:",
+              "t": "zwei Minuten auf der Uhr, und jede richtige Entscheidung bringt Sekunden"
+            },
+            {
+              "b": "Neue Tricks:",
+              "t": "gefälschte Berichtigungszettel und Laternen aus der falschen Stadt"
+            },
+            {
+              "b": "Neu am Tor:",
+              "t": "Rätsel, ein Taschendieb, falsche Münzen und mehr"
+            },
+            {
+              "b": "In der Stadt:",
+              "t": "ein Ruderboot, mehr Möbel, ein Obergeschoss für dein Haus und Musik zu jedem Fest"
+            },
+            {
+              "b": "Wie du aussiehst:",
+              "t": "Mann oder Frau, deine Hautfarbe, ein Friseur und 96 neue Kleidungsstücke"
+            }
+          ],
+          "notes2_ja": [
+            {
+              "b": "新しいゲーム：",
+              "t": "難しさを選べます。いちばん上は「無慈悲」"
+            },
+            {
+              "b": "エンドレスモード：",
+              "t": "数日ごとに難しくなり、お触れと町からの贈り物も"
+            },
+            {
+              "b": "本日の勤務：",
+              "t": "みんな同じ一回の勤務。記録も残ります"
+            },
+            {
+              "b": "ラッシュアワー：",
+              "t": "持ち時間は2分。正しい判断のたびに秒が増えます"
+            },
+            {
+              "b": "新しい手口：",
+              "t": "偽の訂正票と、別の町のランタン"
+            },
+            {
+              "b": "門の新顔：",
+              "t": "なぞなぞ、スリ、偽の硬貨など"
+            },
+            {
+              "b": "町では：",
+              "t": "手漕ぎボート、増えた家具、自宅の2階、そして祭りごとの音楽"
+            },
+            {
+              "b": "あなたの見た目：",
+              "t": "男性か女性か、肌の色、理髪店、そして新しい服96着"
+            }
+          ],
+          "notes2_nl": [
+            {
+              "b": "Nieuw spel:",
+              "t": "kies hoe moeilijk het is, tot en met Genadeloos"
+            },
+            {
+              "b": "Eindeloze modus:",
+              "t": "om de paar dagen moeilijker, met bevelen en geschenken van het stadje"
+            },
+            {
+              "b": "Dienst van de dag:",
+              "t": "één dienst, voor iedereen dezelfde, met een record"
+            },
+            {
+              "b": "Spitsuur:",
+              "t": "twee minuten op de klok, en elke juiste beslissing geeft seconden erbij"
+            },
+            {
+              "b": "Nieuwe trucs:",
+              "t": "vervalste correctiebewijzen, en lantaarns uit de verkeerde stad"
+            },
+            {
+              "b": "Nieuw aan de poort:",
+              "t": "raadsels, een zakkenroller, valse munten en meer"
+            },
+            {
+              "b": "In de stad:",
+              "t": "een roeiboot, meer meubels, een bovenverdieping voor je huis en muziek bij elk feest"
+            },
+            {
+              "b": "Hoe je eruitziet:",
+              "t": "man of vrouw, je huidskleur, een kapper en 96 nieuwe kledingstukken"
+            }
+          ],
+          "notes2_tr": [
+            {
+              "b": "Yeni oyun:",
+              "t": "ne kadar zor olacağını seç, Acımasız'a kadar"
+            },
+            {
+              "b": "Sonsuz mod:",
+              "t": "birkaç günde bir daha zor, fermanlar ve kasabanın hediyeleriyle"
+            },
+            {
+              "b": "Günün vardiyası:",
+              "t": "herkes için aynı olan tek bir vardiya, rekoruyla"
+            },
+            {
+              "b": "Yoğun saat:",
+              "t": "saatte iki dakika var, her doğru karar saniye ekler"
+            },
+            {
+              "b": "Yeni hileler:",
+              "t": "sahte düzeltme fişleri ve yanlış kasabadan fenerler"
+            },
+            {
+              "b": "Kapıda yeni:",
+              "t": "bilmeceler, bir yankesici, sahte paralar ve dahası"
+            },
+            {
+              "b": "Kasabada:",
+              "t": "bir kayık, daha çok mobilya, evine bir üst kat ve her bayrama özel müzik"
+            },
+            {
+              "b": "Görünüşün:",
+              "t": "erkek ya da kadın, ten rengin, bir kuaför ve 96 yeni giysi"
+            }
+          ],
+          "notes2_az": [
+            {
+              "b": "Yeni oyun:",
+              "t": "nə qədər çətin olacağını seçin, Amansıza qədər"
+            },
+            {
+              "b": "Sonsuz rejim:",
+              "t": "bir neçə gündən bir daha çətin, fərmanlar və şəhərin hədiyyələri ilə"
+            },
+            {
+              "b": "Günün növbəsi:",
+              "t": "hamı üçün eyni olan bir növbə, rekordu ilə"
+            },
+            {
+              "b": "Sıx saat:",
+              "t": "saatda iki dəqiqə var, hər düzgün qərar saniyələr əlavə edir"
+            },
+            {
+              "b": "Yeni hiylələr:",
+              "t": "saxta düzəliş vərəqələri və başqa şəhərin fənərləri"
+            },
+            {
+              "b": "Darvazada yeni:",
+              "t": "tapmacalar, bir cibgir, saxta sikkələr və daha çoxu"
+            },
+            {
+              "b": "Şəhərdə:",
+              "t": "avarlı qayıq, daha çox mebel, evinizə ikinci mərtəbə və hər bayrama öz musiqisi"
+            },
+            {
+              "b": "Görünüşünüz:",
+              "t": "kişi və ya qadın, dərinizin rəngi, bərbər və 96 yeni geyim"
+            }
+          ]
+        },
         {
           "version": "3.4.2",
           "notes": [
@@ -400,16 +957,573 @@
       ],
       "files": {
         "android": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate.apk",
-          "sha256": "ca63b5547f5da7c50fed1609280ef7a8ebcc0507170d53e87ed08f2ad23e8082",
-          "size": 65544827
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate.apk",
+          "sha256": "2a4054719fc4e9d5644a29ce2ab3a7451818d3de8e28d457d57497d2a5bb1d20",
+          "size": 73127749
         }
       }
     },
     "native": {
-      "version": "3.4.2",
+      "version": "3.4.3",
       "download": "https://github.com/tikbo/Deepgate/releases/latest",
       "changes": [
+        {
+          "version": "3.4.3",
+          "notes": [
+            "New game: choose how hard it is, up to Merciless",
+            "Endless mode: harder every few days, with decrees and gifts from the town",
+            "Shift of the day: one shift, the same for everybody, with a record",
+            "Rush hour: two minutes on the clock, and every right decision adds seconds",
+            "New tricks: forged correction slips, and lanterns from the wrong town",
+            "New at the gate: riddles, a pickpocket, fake coins and more",
+            "In town: a rowing boat, more furniture, an upstairs for your home and music for every feast",
+            "How you look: man or woman, your skin colour, a hairdresser and 96 new clothes"
+          ],
+          "notes2": [
+            {
+              "b": "New game:",
+              "t": "choose how hard it is, up to Merciless"
+            },
+            {
+              "b": "Endless mode:",
+              "t": "harder every few days, with decrees and gifts from the town"
+            },
+            {
+              "b": "Shift of the day:",
+              "t": "one shift, the same for everybody, with a record"
+            },
+            {
+              "b": "Rush hour:",
+              "t": "two minutes on the clock, and every right decision adds seconds"
+            },
+            {
+              "b": "New tricks:",
+              "t": "forged correction slips, and lanterns from the wrong town"
+            },
+            {
+              "b": "New at the gate:",
+              "t": "riddles, a pickpocket, fake coins and more"
+            },
+            {
+              "b": "In town:",
+              "t": "a rowing boat, more furniture, an upstairs for your home and music for every feast"
+            },
+            {
+              "b": "How you look:",
+              "t": "man or woman, your skin colour, a hairdresser and 96 new clothes"
+            }
+          ],
+          "notes2_zh": [
+            {
+              "b": "新游戏：",
+              "t": "选择难度，最高到“无情”"
+            },
+            {
+              "b": "无尽模式：",
+              "t": "每隔几天更难，有政令，也有镇上的礼物"
+            },
+            {
+              "b": "每日一班：",
+              "t": "所有人都一样的一班，还有纪录"
+            },
+            {
+              "b": "高峰时段：",
+              "t": "两分钟倒计时，每个正确的决定都会加秒"
+            },
+            {
+              "b": "新花招：",
+              "t": "伪造的更正单，还有来自错误城镇的灯笼"
+            },
+            {
+              "b": "门口新鲜事：",
+              "t": "谜语、扒手、假硬币等等"
+            },
+            {
+              "b": "镇上：",
+              "t": "一条划艇、更多家具、你家的二楼，还有每个节日的专属音乐"
+            },
+            {
+              "b": "你的外貌：",
+              "t": "男性或女性、肤色、一家理发店，还有96件新衣服"
+            }
+          ],
+          "notes2_hi": [
+            {
+              "b": "नया खेल:",
+              "t": "चुनिए कि कितना कठिन हो, बेरहम तक"
+            },
+            {
+              "b": "अनंत मोड:",
+              "t": "हर कुछ दिन में और कठिन, फ़रमानों और शहर के तोहफ़ों के साथ"
+            },
+            {
+              "b": "आज की पाली:",
+              "t": "एक पाली, सबके लिए एक जैसी, रिकॉर्ड के साथ"
+            },
+            {
+              "b": "भीड़ का समय:",
+              "t": "घड़ी पर दो मिनट, और हर सही फ़ैसला सेकंड जोड़ता है"
+            },
+            {
+              "b": "नई चालें:",
+              "t": "जाली सुधार पर्चियाँ, और ग़लत शहर की लालटेनें"
+            },
+            {
+              "b": "दरवाज़े पर नया:",
+              "t": "पहेलियाँ, एक जेबकतरा, नक़ली सिक्के और बहुत कुछ"
+            },
+            {
+              "b": "शहर में:",
+              "t": "चप्पू वाली नाव, और फ़र्नीचर, आपके घर की ऊपरी मंज़िल, और हर त्योहार का अपना संगीत"
+            },
+            {
+              "b": "आपका रूप:",
+              "t": "पुरुष या महिला, त्वचा का रंग, नाई की दुकान और 96 नए कपड़े"
+            }
+          ],
+          "notes2_es": [
+            {
+              "b": "Partida nueva:",
+              "t": "elige lo difícil que es, hasta Despiadado"
+            },
+            {
+              "b": "Modo infinito:",
+              "t": "más difícil cada pocos días, con decretos y regalos del pueblo"
+            },
+            {
+              "b": "Turno del día:",
+              "t": "un turno, el mismo para todos, con un récord"
+            },
+            {
+              "b": "Hora punta:",
+              "t": "dos minutos en el reloj, y cada decisión correcta suma segundos"
+            },
+            {
+              "b": "Trucos nuevos:",
+              "t": "hojas de corrección falsificadas y faroles del pueblo equivocado"
+            },
+            {
+              "b": "Novedades en la puerta:",
+              "t": "acertijos, un carterista, monedas falsas y más"
+            },
+            {
+              "b": "En el pueblo:",
+              "t": "una barca de remos, más muebles, un piso de arriba para tu casa y música para cada fiesta"
+            },
+            {
+              "b": "Tu aspecto:",
+              "t": "hombre o mujer, el color de tu piel, una peluquería y 96 prendas nuevas"
+            }
+          ],
+          "notes2_fr": [
+            {
+              "b": "Nouvelle partie :",
+              "t": "choisissez la difficulté, jusqu'à Impitoyable"
+            },
+            {
+              "b": "Mode sans fin :",
+              "t": "plus dur tous les quelques jours, avec des décrets et des cadeaux de la ville"
+            },
+            {
+              "b": "Service du jour :",
+              "t": "un seul service, le même pour tout le monde, avec un record"
+            },
+            {
+              "b": "Heure de pointe :",
+              "t": "deux minutes au compteur, et chaque bonne décision ajoute des secondes"
+            },
+            {
+              "b": "Nouvelles ruses :",
+              "t": "de faux rectificatifs et des lanternes de la mauvaise ville"
+            },
+            {
+              "b": "Du nouveau à la porte :",
+              "t": "des énigmes, un pickpocket, de fausses pièces et plus encore"
+            },
+            {
+              "b": "En ville :",
+              "t": "une barque, plus de meubles, un étage pour votre maison et une musique pour chaque fête"
+            },
+            {
+              "b": "Votre apparence :",
+              "t": "homme ou femme, la couleur de votre peau, un coiffeur et 96 nouveaux vêtements"
+            }
+          ],
+          "notes2_ar": [
+            {
+              "b": "لعبة جديدة:",
+              "t": "اختر مدى الصعوبة، حتى «بلا رحمة»"
+            },
+            {
+              "b": "الوضع اللانهائي:",
+              "t": "أصعب كل بضعة أيام، مع مراسيم وهدايا من البلدة"
+            },
+            {
+              "b": "مناوبة اليوم:",
+              "t": "مناوبة واحدة، هي نفسها للجميع، مع رقم قياسي"
+            },
+            {
+              "b": "ساعة الذروة:",
+              "t": "دقيقتان على الساعة، وكل قرار صحيح يضيف ثواني"
+            },
+            {
+              "b": "حيل جديدة:",
+              "t": "أوراق تصحيح مزوّرة، وفوانيس من البلدة الخطأ"
+            },
+            {
+              "b": "جديد عند البوابة:",
+              "t": "ألغاز ونشّال وعملات مزيفة والمزيد"
+            },
+            {
+              "b": "في البلدة:",
+              "t": "قارب تجديف، ومزيد من الأثاث، وطابق علوي لبيتك، وموسيقى لكل عيد"
+            },
+            {
+              "b": "مظهرك:",
+              "t": "رجل أو امرأة، ولون بشرتك، وحلاق، و96 قطعة ملابس جديدة"
+            }
+          ],
+          "notes2_bn": [
+            {
+              "b": "নতুন খেলা:",
+              "t": "কতটা কঠিন হবে বেছে নিন, নির্মম পর্যন্ত"
+            },
+            {
+              "b": "অনন্ত মোড:",
+              "t": "কয়েক দিন পরপর আরও কঠিন, সঙ্গে ফরমান আর শহরের উপহার"
+            },
+            {
+              "b": "আজকের পালা:",
+              "t": "একটা পালা, সবার জন্য একই, রেকর্ডসহ"
+            },
+            {
+              "b": "ভিড়ের সময়:",
+              "t": "ঘড়িতে দুই মিনিট, আর প্রতিটি সঠিক সিদ্ধান্তে সেকেন্ড বাড়ে"
+            },
+            {
+              "b": "নতুন কৌশল:",
+              "t": "জাল সংশোধন চিরকুট, আর ভুল শহরের লণ্ঠন"
+            },
+            {
+              "b": "ফটকে নতুন:",
+              "t": "ধাঁধা, এক পকেটমার, নকল মুদ্রা আর আরও অনেক কিছু"
+            },
+            {
+              "b": "শহরে:",
+              "t": "একটা বৈঠার নৌকা, আরও আসবাব, আপনার বাড়ির দোতলা, আর প্রতিটি উৎসবের নিজস্ব সুর"
+            },
+            {
+              "b": "আপনার চেহারা:",
+              "t": "পুরুষ বা মহিলা, ত্বকের রং, একটি নাপিতের দোকান আর ৯৬টি নতুন পোশাক"
+            }
+          ],
+          "notes2_pt": [
+            {
+              "b": "Novo jogo:",
+              "t": "escolha a dificuldade, até Impiedoso"
+            },
+            {
+              "b": "Modo infinito:",
+              "t": "mais difícil a cada poucos dias, com decretos e presentes da cidade"
+            },
+            {
+              "b": "Turno do dia:",
+              "t": "um turno, o mesmo para todos, com um recorde"
+            },
+            {
+              "b": "Hora do rush:",
+              "t": "dois minutos no relógio, e cada decisão certa soma segundos"
+            },
+            {
+              "b": "Truques novos:",
+              "t": "folhas de correção falsificadas e lanternas da cidade errada"
+            },
+            {
+              "b": "Novidades no portão:",
+              "t": "charadas, um batedor de carteiras, moedas falsas e mais"
+            },
+            {
+              "b": "Na cidade:",
+              "t": "um barco a remo, mais móveis, um andar de cima para a sua casa e música para cada festa"
+            },
+            {
+              "b": "Sua aparência:",
+              "t": "homem ou mulher, a cor da sua pele, um cabeleireiro e 96 roupas novas"
+            }
+          ],
+          "notes2_ru": [
+            {
+              "b": "Новая игра:",
+              "t": "выберите сложность, вплоть до «Беспощадной»"
+            },
+            {
+              "b": "Бесконечный режим:",
+              "t": "каждые несколько дней сложнее, с указами и подарками города"
+            },
+            {
+              "b": "Смена дня:",
+              "t": "одна смена, одинаковая для всех, с рекордом"
+            },
+            {
+              "b": "Час пик:",
+              "t": "две минуты на часах, и каждое верное решение добавляет секунды"
+            },
+            {
+              "b": "Новые уловки:",
+              "t": "поддельные листы исправления и фонари не из того города"
+            },
+            {
+              "b": "Новое у ворот:",
+              "t": "загадки, карманник, фальшивые монеты и не только"
+            },
+            {
+              "b": "В городе:",
+              "t": "гребная лодка, больше мебели, второй этаж для вашего дома и музыка к каждому празднику"
+            },
+            {
+              "b": "Ваша внешность:",
+              "t": "мужчина или женщина, цвет кожи, парикмахерская и 96 новых вещей"
+            }
+          ],
+          "notes2_ur": [
+            {
+              "b": "نیا کھیل:",
+              "t": "چنیے کہ کتنا مشکل ہو، بے رحم تک"
+            },
+            {
+              "b": "لامحدود موڈ:",
+              "t": "ہر چند دن بعد مزید مشکل، فرمانوں اور شہر کے تحفوں کے ساتھ"
+            },
+            {
+              "b": "آج کی شفٹ:",
+              "t": "ایک شفٹ، سب کے لیے ایک جیسی، ریکارڈ کے ساتھ"
+            },
+            {
+              "b": "رش کا وقت:",
+              "t": "گھڑی پر دو منٹ، اور ہر درست فیصلہ سیکنڈ بڑھاتا ہے"
+            },
+            {
+              "b": "نئی چالیں:",
+              "t": "جعلی تصحیحی پرچیاں، اور غلط شہر کی لالٹینیں"
+            },
+            {
+              "b": "پھاٹک پر نیا:",
+              "t": "پہیلیاں، ایک جیب کترا، جعلی سکے اور بہت کچھ"
+            },
+            {
+              "b": "شہر میں:",
+              "t": "چپو والی کشتی، مزید فرنیچر، آپ کے گھر کی بالائی منزل، اور ہر تہوار کی اپنی موسیقی"
+            },
+            {
+              "b": "آپ کا حلیہ:",
+              "t": "مرد یا عورت، جلد کا رنگ، ایک حجام اور 96 نئے کپڑے"
+            }
+          ],
+          "notes2_id": [
+            {
+              "b": "Permainan baru:",
+              "t": "pilih seberapa sulit, sampai Tanpa ampun"
+            },
+            {
+              "b": "Mode tanpa akhir:",
+              "t": "makin sulit setiap beberapa hari, dengan maklumat dan hadiah dari kota"
+            },
+            {
+              "b": "Giliran jaga hari ini:",
+              "t": "satu giliran, sama untuk semua orang, dengan rekor"
+            },
+            {
+              "b": "Jam sibuk:",
+              "t": "dua menit di jam, dan setiap keputusan benar menambah detik"
+            },
+            {
+              "b": "Tipuan baru:",
+              "t": "lembar koreksi palsu, dan lentera dari kota yang salah"
+            },
+            {
+              "b": "Baru di gerbang:",
+              "t": "teka-teki, seorang pencopet, koin palsu, dan lainnya"
+            },
+            {
+              "b": "Di kota:",
+              "t": "perahu dayung, lebih banyak perabot, lantai atas untuk rumahmu, dan musik untuk setiap perayaan"
+            },
+            {
+              "b": "Penampilanmu:",
+              "t": "pria atau wanita, warna kulitmu, penata rambut, dan 96 pakaian baru"
+            }
+          ],
+          "notes2_de": [
+            {
+              "b": "Neues Spiel:",
+              "t": "Wähle, wie schwer es ist, bis hin zu Gnadenlos"
+            },
+            {
+              "b": "Endlosmodus:",
+              "t": "alle paar Tage schwerer, mit Erlassen und Geschenken der Stadt"
+            },
+            {
+              "b": "Schicht des Tages:",
+              "t": "eine Schicht, für alle dieselbe, mit Rekord"
+            },
+            {
+              "b": "Stoßzeit:",
+              "t": "zwei Minuten auf der Uhr, und jede richtige Entscheidung bringt Sekunden"
+            },
+            {
+              "b": "Neue Tricks:",
+              "t": "gefälschte Berichtigungszettel und Laternen aus der falschen Stadt"
+            },
+            {
+              "b": "Neu am Tor:",
+              "t": "Rätsel, ein Taschendieb, falsche Münzen und mehr"
+            },
+            {
+              "b": "In der Stadt:",
+              "t": "ein Ruderboot, mehr Möbel, ein Obergeschoss für dein Haus und Musik zu jedem Fest"
+            },
+            {
+              "b": "Wie du aussiehst:",
+              "t": "Mann oder Frau, deine Hautfarbe, ein Friseur und 96 neue Kleidungsstücke"
+            }
+          ],
+          "notes2_ja": [
+            {
+              "b": "新しいゲーム：",
+              "t": "難しさを選べます。いちばん上は「無慈悲」"
+            },
+            {
+              "b": "エンドレスモード：",
+              "t": "数日ごとに難しくなり、お触れと町からの贈り物も"
+            },
+            {
+              "b": "本日の勤務：",
+              "t": "みんな同じ一回の勤務。記録も残ります"
+            },
+            {
+              "b": "ラッシュアワー：",
+              "t": "持ち時間は2分。正しい判断のたびに秒が増えます"
+            },
+            {
+              "b": "新しい手口：",
+              "t": "偽の訂正票と、別の町のランタン"
+            },
+            {
+              "b": "門の新顔：",
+              "t": "なぞなぞ、スリ、偽の硬貨など"
+            },
+            {
+              "b": "町では：",
+              "t": "手漕ぎボート、増えた家具、自宅の2階、そして祭りごとの音楽"
+            },
+            {
+              "b": "あなたの見た目：",
+              "t": "男性か女性か、肌の色、理髪店、そして新しい服96着"
+            }
+          ],
+          "notes2_nl": [
+            {
+              "b": "Nieuw spel:",
+              "t": "kies hoe moeilijk het is, tot en met Genadeloos"
+            },
+            {
+              "b": "Eindeloze modus:",
+              "t": "om de paar dagen moeilijker, met bevelen en geschenken van het stadje"
+            },
+            {
+              "b": "Dienst van de dag:",
+              "t": "één dienst, voor iedereen dezelfde, met een record"
+            },
+            {
+              "b": "Spitsuur:",
+              "t": "twee minuten op de klok, en elke juiste beslissing geeft seconden erbij"
+            },
+            {
+              "b": "Nieuwe trucs:",
+              "t": "vervalste correctiebewijzen, en lantaarns uit de verkeerde stad"
+            },
+            {
+              "b": "Nieuw aan de poort:",
+              "t": "raadsels, een zakkenroller, valse munten en meer"
+            },
+            {
+              "b": "In de stad:",
+              "t": "een roeiboot, meer meubels, een bovenverdieping voor je huis en muziek bij elk feest"
+            },
+            {
+              "b": "Hoe je eruitziet:",
+              "t": "man of vrouw, je huidskleur, een kapper en 96 nieuwe kledingstukken"
+            }
+          ],
+          "notes2_tr": [
+            {
+              "b": "Yeni oyun:",
+              "t": "ne kadar zor olacağını seç, Acımasız'a kadar"
+            },
+            {
+              "b": "Sonsuz mod:",
+              "t": "birkaç günde bir daha zor, fermanlar ve kasabanın hediyeleriyle"
+            },
+            {
+              "b": "Günün vardiyası:",
+              "t": "herkes için aynı olan tek bir vardiya, rekoruyla"
+            },
+            {
+              "b": "Yoğun saat:",
+              "t": "saatte iki dakika var, her doğru karar saniye ekler"
+            },
+            {
+              "b": "Yeni hileler:",
+              "t": "sahte düzeltme fişleri ve yanlış kasabadan fenerler"
+            },
+            {
+              "b": "Kapıda yeni:",
+              "t": "bilmeceler, bir yankesici, sahte paralar ve dahası"
+            },
+            {
+              "b": "Kasabada:",
+              "t": "bir kayık, daha çok mobilya, evine bir üst kat ve her bayrama özel müzik"
+            },
+            {
+              "b": "Görünüşün:",
+              "t": "erkek ya da kadın, ten rengin, bir kuaför ve 96 yeni giysi"
+            }
+          ],
+          "notes2_az": [
+            {
+              "b": "Yeni oyun:",
+              "t": "nə qədər çətin olacağını seçin, Amansıza qədər"
+            },
+            {
+              "b": "Sonsuz rejim:",
+              "t": "bir neçə gündən bir daha çətin, fərmanlar və şəhərin hədiyyələri ilə"
+            },
+            {
+              "b": "Günün növbəsi:",
+              "t": "hamı üçün eyni olan bir növbə, rekordu ilə"
+            },
+            {
+              "b": "Sıx saat:",
+              "t": "saatda iki dəqiqə var, hər düzgün qərar saniyələr əlavə edir"
+            },
+            {
+              "b": "Yeni hiylələr:",
+              "t": "saxta düzəliş vərəqələri və başqa şəhərin fənərləri"
+            },
+            {
+              "b": "Darvazada yeni:",
+              "t": "tapmacalar, bir cibgir, saxta sikkələr və daha çoxu"
+            },
+            {
+              "b": "Şəhərdə:",
+              "t": "avarlı qayıq, daha çox mebel, evinizə ikinci mərtəbə və hər bayrama öz musiqisi"
+            },
+            {
+              "b": "Görünüşünüz:",
+              "t": "kişi və ya qadın, dərinizin rəngi, bərbər və 96 yeni geyim"
+            }
+          ]
+        },
         {
           "version": "3.4.2",
           "notes": [
@@ -814,19 +1928,19 @@
       ],
       "files": {
         "windows": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate-Windows.zip",
-          "sha256": "f6e3fc516b9fe4bfa15ecbdb0d860a0804413c73188e3a8a2d9537bfda0b988b",
-          "size": 41182861
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate-Windows.zip",
+          "sha256": "c57afaacff0a92b87626b6e9b685c4d7ce1fa1fc5210687da5e4b565bb80f9c5",
+          "size": 48471953
         },
         "linux": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate-Linux.zip",
-          "sha256": "9d006217913ed55c994aea968d1e5154cd3ccc0eaa17534ed1e391172ee731dd",
-          "size": 44196549
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate-Linux.zip",
+          "sha256": "9eaac645de4119aa7d4a844299b78b83258520627a5d2f9916d1bdc62b7698db",
+          "size": 51751867
         },
         "mac": {
-          "url": "https://github.com/tikbo/Deepgate/releases/download/V3.4.2/Deepgate-Mac.zip",
-          "sha256": "18e38c0092201b82dbf7bc872e4213d03c6cee2e1e103af303a74c0c9116fcaa",
-          "size": 72208046
+          "url": "https://github.com/tikbo/Deepgate/releases/download/v3.4.3/Wickgate-Mac.zip",
+          "sha256": "88cf575d3b7943ab3e90031974530483ff663b60107a1f58adcec6a90076ec33",
+          "size": 79763228
         }
       }
     },
