@@ -4,6 +4,8 @@ A checkpoint at the bottom of the world. Made by **Tikbo**.
 
 Wickgate (called Deepgate until version 3.3) is a game about keeping the gate between the mines of the Underdeep and the lit town of Lanternhold. Check papers, compare seals, question travellers and decide who gets in.
 
+[![Play on itch.io](pictures/play-on-itch.svg)](https://tikbo.itch.io/wickgate)
+
 ## Play in your browser (iPhone, iPad, Android, any computer)
 
 **[tikbo.github.io/Deepgate](https://tikbo.github.io/Deepgate/)**
